@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T08:53:10Z",
+  "updated": "2026-12-04T15:47:36Z",
   "items": [
+    {
+      "id": "4f1927f2d403",
+      "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican plastics facility",
+      "link": "http://www.dol.gov/newsroom/releases/ilab/ilab20261203",
+      "desc": "WASHINGTON – The U.S.-Mexico-Canada Agreement’s Interagency Labor Committee for Monitoring and Enforcement recently&nbsp;called on the Mexican government to investigate alleged violations of workers’ rights&nbsp;at&nbsp;Polygroup Industrias México S.A. de C.V., a plastics manufac",
+      "date": "2026-12-03",
+      "source": "DOL",
+      "category": "dol"
+    },
     {
       "id": "843a30dea7c1",
       "title": "Fuyao Glass America agrees to pay $400K, provide enhanced safety measures to protect workers after federal investigation",
@@ -41,6 +50,96 @@
       "id": "d1732a553612",
       "title": "I-765, Application for Employment Authorization - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5TRWFkTlhXdW5DMk1aLTQ3eUJIc0QtQlVLNlB6T29nOGZTeE11U2swbEh2Mlo4Nk9BWDNrVlZYdUU?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "4be5ac1d63e5",
+      "title": "I-539, Application to Extend/Change Nonimmigrant Status - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE96dENaVm5YM0JWM0U5ejZmbVZINl9iS25uNnhJbXBHQnZZQU9mTC1PZVgtdzU0OTN2MDNQRENqRVA?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "3a473d58dd2e",
+      "title": "I-360, Petition for Amerasian, Widow(er), or Special Immigrant - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKdk8wWl9vaUtYV3JOTUVwdDJpZVhGdG9VblBMLWs2d05UbDQ3UDZleENaZVZieThCNmNueHAzU08?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "d1c6c266383a",
+      "title": "I-129, Petition for a Nonimmigrant Worker - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40LWVkdE1HcGNvbUE0UmVndkkwMlNTMk5YR2VSSll0SjBhYS1YZGV5TFplX045MmVDRjZLZmlFdVY?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "c3cac7ed6c1f",
+      "title": "I-130, Petition for Alien Relative - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBVLXZfTlNic0RpSzhQZFBTWXAyWF85eTcwdU9raU1VN2VOYkdaUExZb3ZXcHIwRlpVSXh5OHB6RTA?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "10a3e320cc5d",
+      "title": "I-907, Request for Premium Processing Service - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5vQ2Z6Y0dpS0lJbmNDOWRaLUlIVmU0NDFvN256NW9LZ2dPMF95MjVvUDBQaWEzcG9XSThaaDItblo?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "ca92e10f725f",
+      "title": "Direct Filing Addresses for Form I-129, Petition for a Nonimmigrant Worker - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZFZYd3luRzBteW9UWTk3VXdab0FUYmJ4TkRIWU5oWVRxNHJDMkFsT0UyT09yZGhxN2VXV21uRXFmdGtpRVlhZU1DN28yUQ?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "3cc327120b25",
+      "title": "Filing Addresses for Form I-539, Application to Extend/Change Nonimmigrant Status - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05aU1LMVJuQVhsLVYzTWxoWTBmbGUyemNZVG5zMVhDYXF2ZV9mNnp4b29qOGV1cURWNDc1T2pNQmY5Mi1vcU1idEs4QVRoZw?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "7c8e1899effd",
+      "title": "I-485, Application to Register Permanent Residence or Adjust Status - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5YRDVXMzBna3dyMDNnMkUwc25idTYtNnpDcTJHZDdwV2tHNFJHcTl5d1Z4UFI3NEdvb1BUWVUxMDc?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "acc3c6b14aa8",
+      "title": "I-864, Affidavit of Support Under Section 213A of the INA - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBWdWU5Y2pndzJrX0FNblh4eWRZR05TMTlWaUxLZXpIekFvdE9qeHVhbUZwdnF6aUVQbnVQLXZIaTU?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "db7895f05877",
+      "title": "Temporary Protected Status Designated Country: El Salvador - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN01PaF9qVV9zWktFcktDSHlkZ1ZJdld3dUl5Z3Zaa2VCQll1ZHpFWXBJYlRZdFh2ekJ1MVhzNkJpYU1NSkxyTUxOdlcta2xYRC13MXdhYVc1OTM4SnA4dVRNd2RXb3VMR2l1amdnVWpCMDByZ0pIWGloNUt3VGpvQU8tMW5GY24zeHNtWVFDZHhZbGFCOE5BSDV3dTJHZmdRcVE2cVdKVjJBbDFqdkYyWXNoOFFZLXJSbjlF?oc=5",
       "desc": "",
       "date": "2026-12-01",
       "source": "USCIS",
@@ -97,15 +196,6 @@
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd2lmX1dBVG9UN3hJalRzczJfRW80Ri00eWtLdDdON2dSbjNkZ2xBQmt0UG5hSlBoRnkzZ1huY2ZNY1h2V0d0MVFWSHVULUxPRDFpNldGQ2JEX0V5NVRsNm5jc2g4aThVWDFpTmo5WjBOQkhjbXRrdnExQUpYY29uWGFrN3ZyaWFjN0Jib0VwZnBMRjFWNHhINmFZcEwyQUlhcnBtU3pleTRzOVhUX0thNGZyNWwteDVQWnd3eUY5bnkyWi1iTGhnQWhSMHY0WWZDbGlOLVFHWXVaVWE4al9CR3lxTmszXzM1UVhMSUZwcEw?oc=5",
       "desc": "",
       "date": "2026-11-27",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "4be5ac1d63e5",
-      "title": "I-539, Application to Extend/Change Nonimmigrant Status - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE96dENaVm5YM0JWM0U5ejZmbVZINl9iS25uNnhJbXBHQnZZQU9mTC1PZVgtdzU0OTN2MDNQRENqRVA?oc=5",
-      "desc": "",
-      "date": "2026-11-24",
       "source": "USCIS",
       "category": "uscis"
     },
@@ -176,15 +266,6 @@
       "id": "e06253b7db1e",
       "title": "Special Immigrant Juvenile (SIJ) Frequently Asked Questions - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOWmdLUDU5Y1ZvZlEwbEU3OW9RbG9SWlZoSEw5M3BIT196U29DUEozRV9ZaXkxUFdOVUxlQkUzeFFKQm1rblZnUU5ZX2gzdFBTcVhHQzB0TVd5cmNiX3I5SHZPbGJGcVNvMXU1QjZxNXVFSUJ1cTFCRWFCbC15OHJsUUJTM3I1QUFxMk44MGR6MHh1WVhLOGRtY2JaR2RFNkF6WEsySU9JOUFLQnlUUTlnT3ZlZVF4d21zVi1hSnAwUS02S0wwakV4ZDFhRUdoTEcwSFZNdTY0UW90Q25lY3dBRnNmLVNKN3BRdXFfYzVSLWZHYWRISVVuWFhUdllJY01BRXQ3MXAwOWJZMVVUeFJOUGYweGpfbUJXaXlYZTczdndqU3VHTDRWT3J5blBtUWM?oc=5",
-      "desc": "",
-      "date": "2026-11-20",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "3a473d58dd2e",
-      "title": "I-360, Petition for Amerasian, Widow(er), or Special Immigrant - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKdk8wWl9vaUtYV3JOTUVwdDJpZVhGdG9VblBMLWs2d05UbDQ3UDZleENaZVZieThCNmNueHAzU08?oc=5",
       "desc": "",
       "date": "2026-11-20",
       "source": "USCIS",
@@ -389,15 +470,6 @@
       "category": "dol"
     },
     {
-      "id": "d1c6c266383a",
-      "title": "I-129, Petition for a Nonimmigrant Worker - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40LWVkdE1HcGNvbUE0UmVndkkwMlNTMk5YR2VSSll0SjBhYS1YZGV5TFplX045MmVDRjZLZmlFdVY?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
       "id": "28395092dcde",
       "title": "I-290B, Notice of Appeal or Motion - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92OE9HeGhSQXFPVzFqYnBLREpCcjJXanZWbXNmaWh4THY1Rk1PZmtpcVVoX1lObDRnVUd4SG11am43dw?oc=5",
@@ -416,15 +488,6 @@
       "category": "uscis"
     },
     {
-      "id": "c3cac7ed6c1f",
-      "title": "I-130, Petition for Alien Relative - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBVLXZfTlNic0RpSzhQZFBTWXAyWF85eTcwdU9raU1VN2VOYkdaUExZb3ZXcHIwRlpVSXh5OHB6RTA?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
       "id": "2ff4741392c6",
       "title": "How Do I Request Premium Processing? - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hMlNwd3B0Qnc0bUprektXUHlMeURqWG5lV2tZc3NDNEZrMzFQYTJxUE5sRGs0VVA1WkxrNWwtal9BcXNsdEhXb296QnBGQjltcVhud1pucWp3aktVOC1PXzJMaXhBeUFzb00tVmphRGEwNV9GV19MemFBcFpadw?oc=5",
@@ -434,27 +497,9 @@
       "category": "uscis"
     },
     {
-      "id": "10a3e320cc5d",
-      "title": "I-907, Request for Premium Processing Service - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5vQ2Z6Y0dpS0lJbmNDOWRaLUlIVmU0NDFvN256NW9LZ2dPMF95MjVvUDBQaWEzcG9XSThaaDItblo?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
       "id": "22fcf5360295",
       "title": "Direct Filing Addresses for Form I-485, Application to Register Permanent Residence or Adjust Status - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWWtkSjR0b0NjSjRLV3FUS1RGcV85R3hMRW82czRPOEVkbzJicmJqMGltWFMyMWZiTC1JZjhmdl9TbUY1WTRwYmJ4V2JzbHl6SUJ0aDI5eUJrXzJhVmhGVnQtY2ZoYXR3Y0UyeWU1VHBmdk9qYXVKc19RcVEwZV90QTBEbUp4MkQtRWFxb3JQR0c5eGxiazVDdnBhZjNSc3pWR2o0aTBkWjhQNVNId3NiTENxOGpEamxaTVRSdUI3SndPeHZDT0RSekdNQ1o2WjJsV3lV?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "ca92e10f725f",
-      "title": "Direct Filing Addresses for Form I-129, Petition for a Nonimmigrant Worker - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZFZYd3luRzBteW9UWTk3VXdab0FUYmJ4TkRIWU5oWVRxNHJDMkFsT0UyT09yZGhxN2VXV21uRXFmdGtpRVlhZU1DN28yUQ?oc=5",
       "desc": "",
       "date": "2026-11-10",
       "source": "USCIS",
@@ -479,15 +524,6 @@
       "category": "uscis"
     },
     {
-      "id": "3cc327120b25",
-      "title": "Filing Addresses for Form I-539, Application to Extend/Change Nonimmigrant Status - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05aU1LMVJuQVhsLVYzTWxoWTBmbGUyemNZVG5zMVhDYXF2ZV9mNnp4b29qOGV1cURWNDc1T2pNQmY5Mi1vcU1idEs4QVRoZw?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
       "id": "2dbd81e92814",
       "title": "I-102, Application for Replacement/Initial Nonimmigrant Arrival-Departure Document - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OV3QyTjFBSm5ab0IxdlB5YlhSZU93Mzd5cG1YNG1qekxnS3dJTjlLNEZoSTNnakNQdGcyTmoxZnA?oc=5",
@@ -502,42 +538,6 @@
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBLM1lERjZPWVVDQ2xZUVd2cXNEY24tamxOeE5Ba0V0Ym1XQzVIbWkwVXZEZFZnQkRvbzN2LWNMSzY?oc=5",
       "desc": "",
       "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "cb02e22696d2",
-      "title": "Direct Filing Addresses for Form I-130, Petition for Alien Relative - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DQmhOTG41bUxBVi1FMVhoYnVtQ3Z4ZGY0aEdNWVRiUm42SlhWZEI2UDFKU3FpWHBvZ2ZnQmZvc0dWTmZQR0VoZDktOVdGQQ?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "7c8e1899effd",
-      "title": "I-485, Application to Register Permanent Residence or Adjust Status - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5YRDVXMzBna3dyMDNnMkUwc25idTYtNnpDcTJHZDdwV2tHNFJHcTl5d1Z4UFI3NEdvb1BUWVUxMDc?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "9aa90471c538",
-      "title": "Direct Filing Addresses for Form I-824, Application for Action on an Approved Application or Petition - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fMjV1emVhWThwejNQZG1KYmRVRllJN0NZNTJSaTBVRzNWNmdSbGxUWUx0RzBsWFJLWkxHa2xoOHZOVjNJWWRaem94ZU52UQ?oc=5",
-      "desc": "",
-      "date": "2026-11-10",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "a7ddbcc51ed7",
-      "title": "G-325A, Biographic Information (for Deferred Action) - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBXbzIwbFo4VHdOandZUFNLelBtdUEzcWVVUkMyUDFvUW1PNGJ5MUJ4ZTZOdVR5cGNWUV9yMktYYWs2Zw?oc=5",
-      "desc": "",
-      "date": "2026-11-09",
       "source": "USCIS",
       "category": "uscis"
     }
