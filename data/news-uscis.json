@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:16:11Z",
+  "updated": "2026-12-06T16:16:41Z",
   "items": [
     {
       "id": "fc39d96f9cbe",
@@ -236,6 +236,15 @@
       "category": "uscis"
     },
     {
+      "id": "27c2e1114f6a",
+      "title": "G-1055 Fee Schedule - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X3dKSXluWWRTcW9vWFI4dzhWTVU5eGp5SFdKelRvWTZ5b2ZpZmlyUzhXSWFMdzFXeFZQNVV0VWNadEpIT1Zqb2ZldHVxa085Nlp1cGZoQ0FjdHJwSVdCc1F1Q1pFUG5MWnVaLVFzRWo3eGxlbVE?oc=5",
+      "desc": "G-1055 Fee Schedule&nbsp;&nbsp;USCIS (.gov)",
+      "date": "2026-11-30",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
       "id": "c49b1f7ef8ae",
       "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: December 2026 - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQekNJd1lWcDV5VTRsY0xqcVNMNjJFRVpHUk9QbjYtdmtoTEM0bWwyUXFHS1liTFFlVzhON2pBTjhOVk9USnFTTmE0akJRczBtaVpfenpWTDlMOURYUnRwOHJXZTc2M09nZVdwRVhMY0VCSFF4NXljbHN1N0tNTy1OazZUYmJkOWh3QUNSMlp2RndDTF9MSjhxaVBrWnduSTJjTmxXemlxSGw2bFhTcmJ2QkdWUkhaVm9EdWtVOWVIR1hBMzRNb3V4Y2NLc2kwTFNxWXZyVGNHSUxwV0VfOHdEMVFtckRZRGRYajdnV0FIdE9LMlVKZmNiZVVqNkhZWXR1QVRXYU91REI1c1N4WUN2NXFGUnFWbzJiaEY1MUVzcnd0Znc?oc=5",
@@ -333,15 +342,6 @@
       "date": "2026-11-19",
       "source": "DOL",
       "category": "dol"
-    },
-    {
-      "id": "27c2e1114f6a",
-      "title": "G-1055 Fee Schedule - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X3dKSXluWWRTcW9vWFI4dzhWTVU5eGp5SFdKelRvWTZ5b2ZpZmlyUzhXSWFMdzFXeFZQNVV0VWNadEpIT1Zqb2ZldHVxa085Nlp1cGZoQ0FjdHJwSVdCc1F1Q1pFUG5MWnVaLVFzRWo3eGxlbVE?oc=5",
-      "desc": "G-1055 Fee Schedule&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-19",
-      "source": "USCIS",
-      "category": "uscis"
     },
     {
       "id": "4c2ec72d361f",
