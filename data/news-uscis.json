@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-07T20:40:34Z",
+  "updated": "2026-12-08T19:26:09Z",
   "items": [
+    {
+      "id": "7c114d0e7cd2",
+      "title": "US Department of Labor recovers $414K in back wages for 110 employees denied full pay by Oklahoma City-based jewelry retailer",
+      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261207",
+      "desc": "OKLAHOMA CITY – The U.S. Department of Labor has recovered $414,072 in back wages for 110 employees of Huntington Fine Jewelers Inc. after an investigation found the retailer violated federal minimum wage and overtime laws.&nbsp;The department’s Wage and Hour Division investigate",
+      "date": "2026-12-07",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "7876aeb479b7",
+      "title": "US Department of Labor, IRS, Pension Benefit Guaranty Corp. release information for annual benefits plan report/return filings",
+      "link": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261207",
+      "desc": "WASHINGTON –&nbsp;The U.S. Department of Labor today announced that its Employee Benefits Security Administration joined the Internal Revenue Service and Pension Benefit Guaranty Corp. in releasing&nbsp;informational copies of the 2026 Form 5500, Form 5500-SF, IRS Form 5500-EZ, I",
+      "date": "2026-12-07",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "096a8536368e",
+      "title": "Additional Form I-765 Categories Available for Online Filing - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkdUUi05WU9vdHRTblNDZURmMUFCcTdzdWR2dnZHblc4WmNxZ2pQTUNJUjBEeHZxQUpaTHhaNTVkVjBwTFZURkprb2ZJdEtZYUh4aGxIUUgxSDRRRzM5dEQ4aGkzR09NMlpGZ1BjMWkzckppQVlnaDhUTTZ3T3RXSFVBY1Y5bXJZalA3YUtqazROblJQbjgzd0JJMnpiYmtBd3NiMmZFem1BQkYteGxkS1hRSVRHVmM?oc=5",
+      "desc": "",
+      "date": "2026-12-07",
+      "source": "USCIS",
+      "category": "uscis"
+    },
     {
       "id": "fc39d96f9cbe",
       "title": "Secretary Sonderling statement on November jobs report",
@@ -218,6 +245,15 @@
       "category": "uscis"
     },
     {
+      "id": "e775c4a184cb",
+      "title": "I-824, Application for Action on an Approved Application or Petition - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9sQ2ZDdjVSVUNOZnJKRnBFQ3FiNTJ6MWNhNWNpYjhMZ3dMYnR0TkJzWVljZ3VJcUVWRWFoR0Q4eS0?oc=5",
+      "desc": "",
+      "date": "2026-12-01",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
       "id": "4a971122160e",
       "title": "US Labor Department cites New Jersey food manufacturer for continuing  to expose workers to machine hazards",
       "link": "http://www.dol.gov/newsroom/releases/osha/osha20261130",
@@ -267,6 +303,15 @@
       "title": "G-1055 Fee Schedule - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X3dKSXluWWRTcW9vWFI4dzhWTVU5eGp5SFdKelRvWTZ5b2ZpZmlyUzhXSWFMdzFXeFZQNVV0VWNadEpIT1Zqb2ZldHVxa085Nlp1cGZoQ0FjdHJwSVdCc1F1Q1pFUG5MWnVaLVFzRWo3eGxlbVE?oc=5",
       "desc": "G-1055 Fee Schedule&nbsp;&nbsp;USCIS (.gov)",
+      "date": "2026-11-30",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "a002402e73db",
+      "title": "I-527 - Amendment to Legacy Form I-526 - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ScEM3UDFqbEdWRER3Mkw5YTRwX3ZUTGhuQ05lYS1hbEZnTVU3bU9RNHpLdWNCMlZpMzBQenlpTzZGNXg1dENvY1JHUDdRTV9KS2xBZDE2WUFmVzVnd21oeFFKSGsxRVI0eVR1NVNCVEs0Q1R5?oc=5",
+      "desc": "",
       "date": "2026-11-30",
       "source": "USCIS",
       "category": "uscis"
@@ -493,51 +538,6 @@
       "link": "http://www.dol.gov/newsroom/releases/vets/vets20261113",
       "desc": "WASHINGTON – The U.S. Department of Labor recognized 772 employers for their commitment to employing and supporting the nation’s service members by presenting them with the 2026 Honoring Investments in Recruiting and Employing American Military Veterans Medallion Award.U.S. Secre",
       "date": "2026-11-13",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "34cf5a0121d0",
-      "title": "Asylum - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdnlMalhaN0JBd2wxakhVWnZUbjMyUWlKdlBOMlRXVGVySEw1Tzc0aDBFTWUxNzlKNU43SVhENEJ1LWdyclhxRk9XQ0Jod19QM09Id1lWVlZTbFdnXzY2WnVhenB6UjlSdlFNajZ3?oc=5",
-      "desc": "Asylum&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-13",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "cda893af24cb",
-      "title": "Direct Filing Addresses for Form I-765, Application for Employment Authorization - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSLV8tcHZJdUJZRjk5M2lmMkc5MUpoTFY0STRRMy1NQ1hPVnRRSVlJbW9SRGVkeUtDLXVucndlRUVWcnRSZTZ1eE9NLVZXdw?oc=5",
-      "desc": "",
-      "date": "2026-11-12",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "894fc00ae7a2",
-      "title": "US Department of Labor announces plans to update employment resources for service members transitioning to civilian life",
-      "link": "http://www.dol.gov/newsroom/releases/vets/vets20261110",
-      "desc": "WASHINGTON&nbsp;–&nbsp;The departments of Labor, War, and Veterans Affairs today announced plans to update assistance programs for&nbsp;veterans leaving the military and entering civilian life to ensure they have timely access to career opportunities and benefits.&nbsp;The initia",
-      "date": "2026-11-10",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "f57dda2cb35e",
-      "title": "US Department of Labor continues to implement President Trump’s deregulatory agenda, announces 5 final rules related to mine safety, health",
-      "link": "http://www.dol.gov/newsroom/releases/msha/msha20261110-0",
-      "desc": "WASHINGTON&nbsp;– The U.S. Department of Labor’s&nbsp;Mine Safety and Health Administration today announced it is furthering President Trump’s executive order aimed at eliminating unnecessary, outdated, and burdensome regulations by issuing five final rules related to mine safety",
-      "date": "2026-11-10",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "f6d2d181dbcd",
-      "title": "US Department of Labor unveils updated proposed rule designed to protect miners’ health from silica dust exposures",
-      "link": "http://www.dol.gov/newsroom/releases/msha/msha20261110",
-      "desc": "WASHINGTON&nbsp;– The U.S. Department of Labor’s&nbsp;Mine Safety and Health Administration today unveiled a proposed rule to better protect the nation’s miners from health hazards associated with exposure to crystalline silica, also known as silica dust or quartz dust.The propos",
-      "date": "2026-11-10",
       "source": "DOL",
       "category": "dol"
     }
