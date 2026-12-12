@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:21:44Z",
+  "updated": "2026-12-12T22:59:40Z",
   "items": [
     {
       "id": "5f4cfed62a26",
@@ -18,6 +18,15 @@
       "date": "2026-12-11",
       "source": "DOL",
       "category": "dol"
+    },
+    {
+      "id": "048fe802ce28",
+      "title": "Federal Grand Jury Returns Indictment Against Two Louisville Men in Visa Fraud Conspiracy - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTFJc1dTZnEwWkxFZE12V0JpMVhXN2dXRWNoX0dtNGVpcHo3aEx6N0FkVnFoeFJ5ckxxcWRSajlfV0hJN1RvUmtpN0JGMmkyWld2cjZaLTRfTVBnMmxMT3pKemUzS1htMEhQNjJCMmg1Zm45RlhhWGNpUlFBX3MtMExmQ2QwajROWGFCX0FyMEZaXzlIcWtPQkJFY0dsRHVUSDg2OHh3WXJBTUF1YUhRdy0tQlA1NVR5VEtKZHhQZG9ZaWxBR0NOcDVmWEtSTE0?oc=5",
+      "desc": "",
+      "date": "2026-12-11",
+      "source": "USCIS",
+      "category": "uscis"
     },
     {
       "id": "b7e0bf907209",
@@ -59,6 +68,24 @@
       "id": "5e4260a209bf",
       "title": "DHS Terminates Temporary Protected Status for Lebanon - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEdMNUZISVZDd3M3R2lROGhER3cyTU5lMzl3bUtkejRlaGRLZVpkQzlvaDlVdTFQT01aWFVsOHNQSzNfaFNoWkVMRENIRUN5MjJjVmIzZ19ncXQ0YnFMeldSODFyUGNvZ3BfS295Q2hzeFZWZmI1MU1jZTVDcU5qZzhXWC01bmxNWVQyajRwVkp3bzlhbWRuUXRYRzQ3c0k?oc=5",
+      "desc": "",
+      "date": "2026-12-10",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "ecb45f2f4d9d",
+      "title": "H-2B Temporary Non-Agricultural Workers - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVFMbkxpRTJQd3I0UEh3a015bTFhZ0hpR3NxQ3NVZXdEREIyR0lpMWoxblhVWGE4d1FSRVk5b0FyVHpWTVJRelFCR2FJNHNRNGYyLVhvWGtTSzhaQXlGVUVxeDFJOENKQ0RNZ0pVakk5bDBzbTVUR1ZlOG9ZV0dDM1dUWnF5c3ZvTzhMdU5tRmlJYzU2YkRJOXk0SGxvaEl0ZkdleXFUcG0zYTJE?oc=5",
+      "desc": "",
+      "date": "2026-12-10",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "650e5c415aed",
+      "title": "Temporary Increase in H-2B Nonimmigrant Visas for FY 2027 - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOFY2WFpwTTlZQWgtcXJWbFJsT2JTeGR3OG9BNzMyU3U5c1hNX1JTbXVmaFk1dXAzcmhWa2RUeE9jWnZmZHF5Um9WUHBDV1JfRmE3eEEtckE5elFxYVh4ZXFVczJ6WVhqOVVCaE9pOHlqeXZmZHBYVkI1Zmc0d0Z2VWF5dXh4WFhKaXQyb3gwdXU2S0JnWF9MV3Q3UUxEWXNlbmUtQTRJcUFrTGxVQ0R3VE02NWdHOHl4U2w2c0VNbk1zUkEzdHV0TmJfckNXNl8xeTVPOEVOQUdzbXJWSlRNZHp1eWhkWDlRM0hPWQ?oc=5",
       "desc": "",
       "date": "2026-12-10",
       "source": "USCIS",
@@ -511,33 +538,6 @@
       "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE53czlrUDZ3Z0JrbnBJYTRSYkhaOUQydEVfZ1Mtdl9HbkowUTBVR1NSOUFYMXFtV2lZby1fX056cw?oc=5",
       "desc": "SAVE&nbsp;&nbsp;USCIS (.gov)",
       "date": "2026-11-23",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "d59b7ccb18a2",
-      "title": "SAVE CaseCheck - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtakxmN0NPNXBtMW1Ub0xiZW5yUFNUMUNweTV0TmZfbEk0TmNjSUl2cmhMOFZnQWd4LUFQRzlxX3VtQWpaVFRYVThRTlAxS0h3VHh5aWZWQVRlWExxTDVfNW1QQm9fRVVnMGJRb1NDWXN1OURCTzZfY1NUMFE?oc=5",
-      "desc": "SAVE CaseCheck&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-23",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "65ef2e4587b7",
-      "title": "Policy Alert - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEllcU1oTUN5dGpiNEZKdi0xelBJcjAwc2JvNG14OFM3V2Z3OUlOLUNNWlEybkg1SHhOanp5RFNzYkRDcV9kckdLaEZxdjc0WjVnbDdmbWlKcG9KX2gtOEEtcXY4cTFxdHFzRURKNHRtSG8yUVRrNGNwVklDUUlRTm9NQTVOSVFVaVFOeXZCUDV3ZkRBX3dSUy01WFNsVjQ?oc=5",
-      "desc": "Policy Alert&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-20",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "cd1fc820941e",
-      "title": "Special Immigrant Juveniles - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mMjhQWUpTY3VYUG9yN05aX1dpTjgySWZMeTJHWkt4X1VoN3NSLWlhc0h2MDExVjAwWE9TUjhlQnI5UDJTaVFERkhqcG9Yb0FSbTRsWXpn?oc=5",
-      "desc": "Special Immigrant Juveniles&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-20",
       "source": "USCIS",
       "category": "uscis"
     }
