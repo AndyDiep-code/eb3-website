@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-10T23:56:00Z",
+  "updated": "2026-12-12T00:21:44Z",
   "items": [
+    {
+      "id": "5f4cfed62a26",
+      "title": "US Department of Labor issues statement on cyber incident targeting state unemployment insurance systems",
+      "link": "http://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+      "desc": "WASHINGTON – The U.S. Department of Labor and its Office of Inspector General are coordinating with state workforce agencies and federal law enforcement in response to cyberattacks targeting state-administered unemployment insurance systems. No federal cyber infrastructure has be",
+      "date": "2026-12-11",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "aef305467956",
+      "title": "US Department of Labor takes action following antisemitic event at Job Corps Center",
+      "link": "http://www.dol.gov/newsroom/releases/osec/osec20261211",
+      "desc": "WASHINGTON –&nbsp;Following revelations of antisemitic acts by students from the Quentin N. Burdick Job Corps Center in Minot, North Dakota, the Department of Labor released the following statement:“Every student who took part in these heinous actions has been expelled from the c",
+      "date": "2026-12-11",
+      "source": "DOL",
+      "category": "dol"
+    },
     {
       "id": "b7e0bf907209",
       "title": "US Department of Labor publishes final H-1B wage rule, protecting American workers from cheap foreign labor",
@@ -68,6 +86,15 @@
       "id": "750e6ffd4c7b",
       "title": "USCIS-Issued Documents and How to Correct, Update, or Replace Them - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wQjFkNFc5MFBhbnpLWk01TzVMLXlWUUFtYThUQ2F0bDFvVF9mWVc5YzJKT2RMMDZ1VmVaQVVMWm82MW9TRUE?oc=5",
+      "desc": "",
+      "date": "2026-12-09",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "f28cbc20b6e1",
+      "title": "How to Track Delivery of USCIS-Issued Notices and Documents - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGVXdE1yRWtTTUQzUUFMeGk4VnNQRURIZXhrQUZrUUxSci1fbGdreDVYaldHYVdQbENNdlA0ZmdzMTh4VkdKMnVRTXI4U25FQWNQdU5SNlRZcnlQNTlfREE0am1TejVvTWIzc0hONF85NzNqNXE1U25FYjJMTHdsNVBSa0N6UzFjMGRqVm90QzVzbkt6V191a1hmX1Qtc2FMMXIyLVJB?oc=5",
       "desc": "",
       "date": "2026-12-09",
       "source": "USCIS",
@@ -511,33 +538,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mMjhQWUpTY3VYUG9yN05aX1dpTjgySWZMeTJHWkt4X1VoN3NSLWlhc0h2MDExVjAwWE9TUjhlQnI5UDJTaVFERkhqcG9Yb0FSbTRsWXpn?oc=5",
       "desc": "Special Immigrant Juveniles&nbsp;&nbsp;USCIS (.gov)",
       "date": "2026-11-20",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "e06253b7db1e",
-      "title": "Special Immigrant Juvenile (SIJ) Frequently Asked Questions - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOWmdLUDU5Y1ZvZlEwbEU3OW9RbG9SWlZoSEw5M3BIT196U29DUEozRV9ZaXkxUFdOVUxlQkUzeFFKQm1rblZnUU5ZX2gzdFBTcVhHQzB0TVd5cmNiX3I5SHZPbGJGcVNvMXU1QjZxNXVFSUJ1cTFCRWFCbC15OHJsUUJTM3I1QUFxMk44MGR6MHh1WVhLOGRtY2JaR2RFNkF6WEsySU9JOUFLQnlUUTlnT3ZlZVF4d21zVi1hSnAwUS02S0wwakV4ZDFhRUdoTEcwSFZNdTY0UW90Q25lY3dBRnNmLVNKN3BRdXFfYzVSLWZHYWRISVVuWFhUdllJY01BRXQ3MXAwOWJZMVVUeFJOUGYweGpfbUJXaXlYZTczdndqU3VHTDRWT3J5blBtUWM?oc=5",
-      "desc": "",
-      "date": "2026-11-20",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "3d3656394d60",
-      "title": "US Department of Labor announces final rule clarifying employee, independent contractor status under federal wage and hour laws",
-      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261119",
-      "desc": "WASHINGTON – The U.S. Department of Labor’s&nbsp;Wage and Hour Division today announced a&nbsp;final rule to revise its analysis for distinguishing between employees and independent contractors under the Fair Labor Standards Act and two related federal laws. The new final rule pr",
-      "date": "2026-11-19",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "3bd1b0f65c79",
-      "title": "Alien Registration Requirement - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GMFR1UUROdnQ4RXo2cUJsbjAwV0RCb3E3XzVmNjBmck5CN2gzMERyaHZHbHJFb3o1Mi1qWVlsZ0V6bjhPQlZWYTNMdVRFa19m?oc=5",
-      "desc": "",
-      "date": "2026-11-19",
       "source": "USCIS",
       "category": "uscis"
     }
