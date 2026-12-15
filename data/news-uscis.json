@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T22:44:16Z",
+  "updated": "2026-12-15T03:26:25Z",
   "items": [
+    {
+      "id": "33ed7a521e3c",
+      "title": "US Department of Labor announces availability of $65M in grants to help community colleges build Workforce Pell programs",
+      "link": "http://www.dol.gov/newsroom/releases/eta/eta20261214",
+      "desc": "WASHINGTON&nbsp;– The U.S. Department of Labor today announced the availability of $65 million in funding for programs that help community colleges rapidly and effectively meet the hiring needs of employers while also filling critical gaps in high-demand sectors, including nuclea",
+      "date": "2026-12-14",
+      "source": "DOL",
+      "category": "dol"
+    },
     {
       "id": "5f4cfed62a26",
       "title": "US Department of Labor issues statement on cyber incident targeting state unemployment insurance systems",
@@ -123,6 +132,15 @@
       "title": "How to Track Delivery of USCIS-Issued Notices and Documents - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGVXdE1yRWtTTUQzUUFMeGk4VnNQRURIZXhrQUZrUUxSci1fbGdreDVYaldHYVdQbENNdlA0ZmdzMTh4VkdKMnVRTXI4U25FQWNQdU5SNlRZcnlQNTlfREE0am1TejVvTWIzc0hONF85NzNqNXE1U25FYjJMTHdsNVBSa0N6UzFjMGRqVm90QzVzbkt6V191a1hmX1Qtc2FMMXIyLVJB?oc=5",
       "desc": "",
+      "date": "2026-12-09",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "358d9258dcf1",
+      "title": "Contact Us - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oVTJmaDV0Y0pFdHdPMzI1S3p0NGxMbjFnWS0xdEZWLW5tWTdvcXAzaHE5cHBJY21ER2U2cUs5a1FRN3VmVXlTeU11ZHN2X25td3VR?oc=5",
+      "desc": "Contact Us&nbsp;&nbsp;USCIS (.gov)",
       "date": "2026-12-09",
       "source": "USCIS",
       "category": "uscis"
@@ -519,24 +537,6 @@
       "title": "How to Change Your Address - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJMkN1a3FBUHltWmFHeXE4YVlJT2xDTmdiYVNlSkpMNVNRaml2VFh1WWlHVUZrcWdvZ1E0aWVrczVqMWd3WW40Nkw3cw?oc=5",
       "desc": "How to Change Your Address&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-23",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "fffcd4928358",
-      "title": "AR-11, Alien’s Change of Address Card - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBNZGUtRVZjUkdGRkF4WTBfNWRZcDdGbmN4cDM0Yy1kZkRhWkxfRi1xNnkwTkhXT3o0QjdIbE8xaUI?oc=5",
-      "desc": "",
-      "date": "2026-11-23",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "27ef62fe372c",
-      "title": "SAVE - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE53czlrUDZ3Z0JrbnBJYTRSYkhaOUQydEVfZ1Mtdl9HbkowUTBVR1NSOUFYMXFtV2lZby1fX056cw?oc=5",
-      "desc": "SAVE&nbsp;&nbsp;USCIS (.gov)",
       "date": "2026-11-23",
       "source": "USCIS",
       "category": "uscis"
