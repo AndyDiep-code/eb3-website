@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:52:55Z",
+  "updated": "2026-12-16T17:52:35Z",
   "items": [
     {
       "id": "969b0596f9d1",
@@ -18,6 +18,24 @@
       "date": "2026-12-14",
       "source": "DOL",
       "category": "dol"
+    },
+    {
+      "id": "76563967cd6f",
+      "title": "I-9 Central - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKa19LdVFRNUpFOTRtU1l1em8xVDRmVWtzZDB6SS1reVdRNEJDSy0zVG14TzVxdmdTTHRVaWMxbjFzNmVKaEJfUA?oc=5",
+      "desc": "I-9 Central&nbsp;&nbsp;USCIS (.gov)",
+      "date": "2026-12-14",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "27ef62fe372c",
+      "title": "SAVE - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE53czlrUDZ3Z0JrbnBJYTRSYkhaOUQydEVfZ1Mtdl9HbkowUTBVR1NSOUFYMXFtV2lZby1fX056cw?oc=5",
+      "desc": "SAVE&nbsp;&nbsp;USCIS (.gov)",
+      "date": "2026-12-14",
+      "source": "USCIS",
+      "category": "uscis"
     },
     {
       "id": "5f4cfed62a26",
@@ -150,6 +168,15 @@
       "title": "Contact Us - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oVTJmaDV0Y0pFdHdPMzI1S3p0NGxMbjFnWS0xdEZWLW5tWTdvcXAzaHE5cHBJY21ER2U2cUs5a1FRN3VmVXlTeU11ZHN2X25td3VR?oc=5",
       "desc": "Contact Us&nbsp;&nbsp;USCIS (.gov)",
+      "date": "2026-12-09",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "51d7b8e6a5a9",
+      "title": "Change of Address Procedures for VAWA/T/U Cases and Form I-751 Abuse Waivers - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMzFTRHVPZk5UbkpqaG4zWmNacTI1RTVQWk1KWXpEbF9uV0VYbzdtMVFGMTJTMnlOM0NuUXFrRU4zaUE2RW1zdWx1RHAwN2lLS2ZQWk81TFBfLUc4MWNMSGt5bXlUcHhaTGttRjRQdVBzdngzekF2dWx6dDF3OGhOVEQwWTc5MXBZMUNJNDlzT2pHZUpjbFFYdDd4ZWJBejVkdVFjYkdsdDFuLXpsU01JM2xzQVFVZUY5TXJyYTV6eUl2dHluY2ZDcTVtYU1jNF9oRHAyR0tIX3dueFRlMmc?oc=5",
+      "desc": "",
       "date": "2026-12-09",
       "source": "USCIS",
       "category": "uscis"
@@ -511,33 +538,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ScEM3UDFqbEdWRER3Mkw5YTRwX3ZUTGhuQ05lYS1hbEZnTVU3bU9RNHpLdWNCMlZpMzBQenlpTzZGNXg1dENvY1JHUDdRTV9KS2xBZDE2WUFmVzVnd21oeFFKSGsxRVI0eVR1NVNCVEs0Q1R5?oc=5",
       "desc": "",
       "date": "2026-11-30",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "c49b1f7ef8ae",
-      "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: December 2026 - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQekNJd1lWcDV5VTRsY0xqcVNMNjJFRVpHUk9QbjYtdmtoTEM0bWwyUXFHS1liTFFlVzhON2pBTjhOVk9USnFTTmE0akJRczBtaVpfenpWTDlMOURYUnRwOHJXZTc2M09nZVdwRVhMY0VCSFF4NXljbHN1N0tNTy1OazZUYmJkOWh3QUNSMlp2RndDTF9MSjhxaVBrWnduSTJjTmxXemlxSGw2bFhTcmJ2QkdWUkhaVm9EdWtVOWVIR1hBMzRNb3V4Y2NLc2kwTFNxWXZyVGNHSUxwV0VfOHdEMVFtckRZRGRYajdnV0FIdE9LMlVKZmNiZVVqNkhZWXR1QVRXYU91REI1c1N4WUN2NXFGUnFWbzJiaEY1MUVzcnd0Znc?oc=5",
-      "desc": "",
-      "date": "2026-11-27",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "e09081b68399",
-      "title": "US Department of Labor proposes to update fiduciary rule to affirm Employee Retirement Income Security Act’s exclusive purpose rule",
-      "link": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261123",
-      "desc": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today issued proposed amendments to the investment duties regulation to clarify the fiduciary duty of loyalty under the Employee Retirement Income Security Act.The proposed rule seeks to end the",
-      "date": "2026-11-23",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "9229c0ffc44f",
-      "title": "Oakdale Visa Fraud Scheme Ringleader Sentenced to 10 Years in Federal Prison; Four Co-Conspirators Also Sentenced to Five Years Each - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVi1ESllldDBmbGl1T0JIT1dZVDEzbnM0UTAyLUcteUFCRTI1TExMU2xlTk04V2JDaVcyTTg0SGRBcHVRaDg4dUpCanFPOVhTYTNqeHJiSDlpTFM3OGZHSkxCaVB5cTlCX1BpMVhFdS1GSnkzbjZ6NndsenVKMU1mNTVCbi1HTGxtSDNDU0FiTkswWU1OdE5JcDRpd3RDYmQwYXhmWTUzODFCMWFiV0FuTXhHSnZRY05MTHpveDlRWTJLWDJsVV9mTjkzUWVYQm56ZFhlS05HcHczdw?oc=5",
-      "desc": "",
-      "date": "2026-11-23",
       "source": "USCIS",
       "category": "uscis"
     }
