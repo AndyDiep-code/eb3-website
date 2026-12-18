@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-17T14:07:07Z",
+  "updated": "2026-12-18T13:44:06Z",
   "items": [
+    {
+      "id": "a4e17632bd70",
+      "title": "US Department of Labor recovers $394K in back wages for 98 workers denied overtime pay by Guam mechanical contractor",
+      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261217",
+      "desc": "TAMUNING, GUAM&nbsp;– The U.S. Department of Labor has recovered $394,415 in back wages for 98 workers after an investigation found a mechanical contractor failed to pay employees for driving and required travel time, in violation of federal wage law.Investigators with the depart",
+      "date": "2026-12-17",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "aefa5b6c6182",
+      "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican auto parts facility",
+      "link": "http://www.dol.gov/newsroom/releases/ilab/ilab20261217",
+      "desc": "WASHINGTON – The U.S.-Mexico-Canada Agreement’s Interagency Labor Committee for Monitoring and Enforcement announced that it&nbsp;called on the Mexican government to investigate alleged violations of workers’ rights&nbsp;at&nbsp;Hansuh Automotive Mexico S.A. de C.V., an auto part",
+      "date": "2026-12-17",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "35f12d8cd004",
+      "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSzRYTFREdzc2aEZPZ0Z5R1M3QTFDQlRhbVd0WkZWU05iVXo1cGY4QlpUWFRxcGZqd3dzRU9vMmRGRXlUdWNEaVhpQVlIUVhyNDgweDljQ3RrZko2SDFqTjQ1bXg4NllGd245R3BCaExJZFNYTnBzSFJOR09jdmQ2SFk3Nnh2MmNHRm9JWW0zRTczLXJpNFNKWXhQcEtZYW9odjlfTWNNVUZMTm1nWXBKOHBVZ0Jza2t1X29CcA?oc=5",
+      "desc": "",
+      "date": "2026-12-17",
+      "source": "USCIS",
+      "category": "uscis"
+    },
     {
       "id": "8aebfcae0766",
       "title": "US Department of Labor, White House Super Intelligence Force launch SI Workforce Hub",
@@ -38,6 +65,24 @@
       "category": "dol"
     },
     {
+      "id": "27ef62fe372c",
+      "title": "SAVE - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE53czlrUDZ3Z0JrbnBJYTRSYkhaOUQydEVfZ1Mtdl9HbkowUTBVR1NSOUFYMXFtV2lZby1fX056cw?oc=5",
+      "desc": "SAVE&nbsp;&nbsp;USCIS (.gov)",
+      "date": "2026-12-15",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "4c2ec72d361f",
+      "title": "I-131, Application for Travel Documents, Parole Documents, and Arrival/Departure Records - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1FVVhjZ2xKNmp6T25Bd29wSFBIRUd3WHFiM3h4OXlhV1poTE9PZ1RESy1wdXc3WFpkcHZGaElQODg?oc=5",
+      "desc": "",
+      "date": "2026-12-15",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
       "id": "33ed7a521e3c",
       "title": "US Department of Labor announces availability of $65M in grants to help community colleges build Workforce Pell programs",
       "link": "http://www.dol.gov/newsroom/releases/eta/eta20261214",
@@ -56,18 +101,18 @@
       "category": "uscis"
     },
     {
-      "id": "27ef62fe372c",
-      "title": "SAVE - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE53czlrUDZ3Z0JrbnBJYTRSYkhaOUQydEVfZ1Mtdl9HbkowUTBVR1NSOUFYMXFtV2lZby1fX056cw?oc=5",
-      "desc": "SAVE&nbsp;&nbsp;USCIS (.gov)",
+      "id": "1fffde47bbd6",
+      "title": "Special Immigrant Religious Workers - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd3I1Z2ZPUzJrbjBQSjlUWFhrLVJCZXJyV1VKLVVZX1JCdlhKUzE1bHNPQl80VnNXVFcxaldWaGM4TDljX2ZpVWZlZUJIWjFoaXhPdzlUdmJadnVnbUxGWXlyX3dKUlNiMTNJdlp4ZGVobUFfaDR5QzgyV0RrTVlINlNhbHBrWTJoN0o3NmxIc0I2anFVNVdIM2h0TlBoZ2hnblNKMEtXcGR1Q3J6VFhmck1jdE1hanBMTjJfVXo1cEF4TWpPdkNqLUc2ZWFCZEVQcVZSZnhILXJGSVplLXU2TFhZbGx6cG1ETWZpbA?oc=5",
+      "desc": "",
       "date": "2026-12-14",
       "source": "USCIS",
       "category": "uscis"
     },
     {
-      "id": "1fffde47bbd6",
-      "title": "Special Immigrant Religious Workers - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd3I1Z2ZPUzJrbjBQSjlUWFhrLVJCZXJyV1VKLVVZX1JCdlhKUzE1bHNPQl80VnNXVFcxaldWaGM4TDljX2ZpVWZlZUJIWjFoaXhPdzlUdmJadnVnbUxGWXlyX3dKUlNiMTNJdlp4ZGVobUFfaDR5QzgyV0RrTVlINlNhbHBrWTJoN0o3NmxIc0I2anFVNVdIM2h0TlBoZ2hnblNKMEtXcGR1Q3J6VFhmck1jdE1hanBMTjJfVXo1cEF4TWpPdkNqLUc2ZWFCZEVQcVZSZnhILXJGSVplLXU2TFhZbGx6cG1ETWZpbA?oc=5",
+      "id": "d9f8e5756802",
+      "title": "Secretary of Homeland Security Announces Termination of Temporary Protected Status for Lebanon, EADs Expire Feb. 12, 2027 - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUGRfQ1EyakJMVW1oYXJUMUpmN2hwZUh5Q0pUV01nZWlrUGQyZGNzOU41UjI2X1BTQXIwcVBkUDMwSElEcUo5d3ZKZlM3ZnRqcFl4bTFtZGk2TEloTmhTdUp2NFRNVXNvSE5PMUEzcmdzejZkbWt5Tmg2SE5tcmdhbVhHVEtndWdUUXM0VlNSLXd1RTFoX0ppVUkyczIyMXZJb2FLOVZPY3ZrTm4weXlqVE9fNG54VGhXZU9xbjVJcDMwblA0SEJjV2REU0JBNEFNMHpmaHlMREJ5TkhLbnk1WUM3ZXBhS2djVVdZ?oc=5",
       "desc": "",
       "date": "2026-12-14",
       "source": "USCIS",
@@ -493,51 +538,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1ZKVHBocnF3Q3ZBVVg2c0NjelNHaExXVnpncDJDUFpucXBnMEFqaXhqcEdFUlIyZEd6QjlWX1pNWERBbUdsNl9mM24xYXlSa0xCSmpBandwV0MtRl9OR0hHVk8yNVRZMzFOYXRHdGh4XzhYSE1BZWVtQ1V6Ry1HbEZ2WGNoQVJud3ZQZjBqV0s2QlR0NkFmYmZHVVpreXdMcGFIV3VWQ2ZEUmk5a1c4LUk5QjFhdw?oc=5",
       "desc": "",
       "date": "2026-12-01",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "e775c4a184cb",
-      "title": "I-824, Application for Action on an Approved Application or Petition - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9sQ2ZDdjVSVUNOZnJKRnBFQ3FiNTJ6MWNhNWNpYjhMZ3dMYnR0TkJzWVljZ3VJcUVWRWFoR0Q4eS0?oc=5",
-      "desc": "",
-      "date": "2026-12-01",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "4c2ec72d361f",
-      "title": "I-131, Application for Travel Documents, Parole Documents, and Arrival/Departure Records - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1FVVhjZ2xKNmp6T25Bd29wSFBIRUd3WHFiM3h4OXlhV1poTE9PZ1RESy1wdXc3WFpkcHZGaElQODg?oc=5",
-      "desc": "",
-      "date": "2026-12-01",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "002ff8755bdb",
-      "title": "Direct Filing Addresses for Form I-131, Application for Travel Document, Parole Documents, and Arrival/Departure Records, for Those Requesting Parole in Place - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80cy14ckFmcjVKOWdicGJXZzVPd21sUDR3b2QwMEk2dGRwYU1hcUZhV3hGdEZhc3IybzNFSFExdFVTaEdLb3d1elQteEI5WFQzR2EzWmJrTDZUZDJ3aW9DZVl1dE5FVlVZVDdVcA?oc=5",
-      "desc": "",
-      "date": "2026-12-01",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "4a971122160e",
-      "title": "US Labor Department cites New Jersey food manufacturer for continuing  to expose workers to machine hazards",
-      "link": "http://www.dol.gov/newsroom/releases/osha/osha20261130",
-      "desc": "THOROFARE, NJ – The U.S. Department of Labor has cited a food manufacturer for failing to abate previous safety violations and for two repeat violations involving machine guarding hazards.&nbsp;Investigators with the Occupational Safety and Health Administration initially conduct",
-      "date": "2026-11-30",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "098a3bda6833",
-      "title": "G-1055, Fee Schedule - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15NGZua3BBZEtGNy1CeGo4cDdCZXBvd1NZTFM1UE1aRTU4VXZENUpMVERWazhaZGxxOHJEeGc3dFdQUQ?oc=5",
-      "desc": "G-1055, Fee Schedule&nbsp;&nbsp;USCIS (.gov)",
-      "date": "2026-11-30",
       "source": "USCIS",
       "category": "uscis"
     }
