@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:09:06Z",
+  "updated": "2026-12-21T16:46:20Z",
   "items": [
     {
       "id": "d304406b1eb6",
@@ -24,6 +24,15 @@
       "title": "Unlawful Presence and Inadmissibility - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUROWUZ6QXU1R0hXUVVJTjdKcTZYSTU1dmFrME1EaXJPUWY5QlRoOTNlNHdGYm9VcEZWMVlPYzF5YjBKWU5JX05rTFVBOFRRNHFKU2xiOUN3elBNUzRCS0x3RkluSzU5QmtzS3pMWGVGRUhWZThZWnpsUDUxc2Y2QnVPdk1XWGc3Ukl3NnFFZUJhaHpFcmc?oc=5",
       "desc": "",
+      "date": "2026-12-18",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
+      "id": "0fc1dd61d525",
+      "title": "Travel Documents - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQem4zV05uQV82aWFpcW8yMkNTV0pZWV8ybXZvWXRLLXVvZ2hGUUNzOWljRExaNjZlS3RtdVN6blduYVJPUEVOSWJZWWNUTC1ZZm0tSm9XbXpESWVIRUtoRWRTdDJxcFhwdUN3YWVhMy1iVHBidHlFRGR3T3dXQXY3V056c3R6eWItaDlvRWd3?oc=5",
+      "desc": "Travel Documents&nbsp;&nbsp;USCIS (.gov)",
       "date": "2026-12-18",
       "source": "USCIS",
       "category": "uscis"
@@ -527,15 +536,6 @@
       "id": "3cc327120b25",
       "title": "Filing Addresses for Form I-539, Application to Extend/Change Nonimmigrant Status - USCIS (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05aU1LMVJuQVhsLVYzTWxoWTBmbGUyemNZVG5zMVhDYXF2ZV9mNnp4b29qOGV1cURWNDc1T2pNQmY5Mi1vcU1idEs4QVRoZw?oc=5",
-      "desc": "",
-      "date": "2026-12-01",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "7c8e1899effd",
-      "title": "I-485, Application to Register Permanent Residence or Adjust Status - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5YRDVXMzBna3dyMDNnMkUwc25idTYtNnpDcTJHZDdwV2tHNFJHcTl5d1Z4UFI3NEdvb1BUWVUxMDc?oc=5",
       "desc": "",
       "date": "2026-12-01",
       "source": "USCIS",
