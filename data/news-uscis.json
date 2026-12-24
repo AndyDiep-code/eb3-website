@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23T14:44:57Z",
+  "updated": "2026-12-24T14:45:18Z",
   "items": [
+    {
+      "id": "753608c0386f",
+      "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
+      "link": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+      "desc": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families.&nbsp;The proposal ",
+      "date": "2026-12-23",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "688889aedbd8",
+      "title": "When to File Your Adjustment of Status Application for Family-Sponsored or Employment-Based Preference Visas: January 2027 - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQYWpsd2pWVFpWYU5LcGFfT0VGd1A2MnBFQTNGMnQ3RkFFWVdBeGN2MDc5VVJHVHN3Ujd0MER1U3l2aUFWUnJjeUJXdFphTEkxTlRWZVMyRzJJWU9nRUZtWVZ4SUQ3TzhKd2htalVxaktFMzd0bWpseFR0S0pqSHNMRWw5TlhiUmJHWHlleVpmNEVNNGlDYzhqbnNxakhQR1l5TE9RaXkyYTFhaHd3S1dURExrNTluejgzNkJFRlRsVDE2bERsSE5zd3lLX2NPQkg5ZTBENU41TEp4WVZxV1pOaUxyMzQtMFNqSGx4Tk1lcWZNNXlYYUYxaUptRHBlakxoYkVOSmVEaFFMYXVlWkR2Tk1QcUkxSi0tLW10VWJuRDFJU28?oc=5",
+      "desc": "",
+      "date": "2026-12-23",
+      "source": "USCIS",
+      "category": "uscis"
+    },
     {
       "id": "3468c3d236de",
       "title": "US Labor Department cites Illinois plumbing contractor for willfully, repeatedly exposing workers to trenching hazards",
@@ -461,6 +479,15 @@
       "category": "uscis"
     },
     {
+      "id": "d58c67fa50e2",
+      "title": "Forms Available to File Online - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UYTRrY0l0X2hKLUowRkQ3emlseU9kcFlyTjc4dU80UGxaQ2V1LS05RUJYMmZGM3dxczBHLVVfam9MZVkwbHZfRHJYaUJxUW16bjllMWkxS2pTSFQ1Yk04ZFoxc29yaHVBY1p1cDJ0RFBHQQ?oc=5",
+      "desc": "",
+      "date": "2026-12-07",
+      "source": "USCIS",
+      "category": "uscis"
+    },
+    {
       "id": "fc39d96f9cbe",
       "title": "Secretary Sonderling statement on November jobs report",
       "link": "http://www.dol.gov/newsroom/releases/osec/osec20261204",
@@ -511,33 +538,6 @@
       "link": "http://www.dol.gov/newsroom/releases/ilab/ilab20261203",
       "desc": "WASHINGTON – The U.S.-Mexico-Canada Agreement’s Interagency Labor Committee for Monitoring and Enforcement recently&nbsp;called on the Mexican government to investigate alleged violations of workers’ rights&nbsp;at&nbsp;Polygroup Industrias México S.A. de C.V., a plastics manufac",
       "date": "2026-12-03",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "843a30dea7c1",
-      "title": "Fuyao Glass America agrees to pay $400K, provide enhanced safety measures to protect workers after federal investigation",
-      "link": "http://www.dol.gov/newsroom/releases/osha/osha20261202",
-      "desc": "MORAINE, OH – The U.S. Department of Labor and automotive glass manufacturer Fuyao Glass America Inc. have reached an agreement requiring the employer to pay $399,999 in penalties to resolve several safety violations found at its Moraine facility in January 2026.The department’s ",
-      "date": "2026-12-02",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "caf98636a0a2",
-      "title": "US Department of Labor recovers $325K in back wages for Tennessee property management maintenance workers",
-      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261202",
-      "desc": "NASHVILLE, TN – The U.S. Department of Labor recovered $325,565 in back wages from a property management employer who failed to pay maintenance employees their full wages and fired the workers after they asked about unpaid overtime.The department’s&nbsp;Wage and Hour Division fou",
-      "date": "2026-12-02",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "5230417f34f9",
-      "title": "US Department of Labor investigation recovers $452K in back wages for 64 workers denied full wages by warehouse operator",
-      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261201",
-      "desc": "FONTANA, CA&nbsp;– The U.S. Department of Labor has recovered $452,254 in back wages for 64 workers after an investigation found that a warehouse operator denied those workers their full wages, in violation of federal law.The department’s Wage and Hour Division determined that Ar",
-      "date": "2026-12-01",
       "source": "DOL",
       "category": "dol"
     }
