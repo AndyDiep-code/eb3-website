@@ -110,7 +110,7 @@ export function VisaBulletinDashboard() {
         <SummaryStat label={`FY${data.fy} Net Δ (Bảng B)`} value={netDeltaB} valueClassName="text-accent" />
         <SummaryStat
           label="Tổng tiến từ đáy FY2022"
-          value="+34 tháng"
+          value="+37 tháng"
           valueClassName="text-primary"
         />
       </div>

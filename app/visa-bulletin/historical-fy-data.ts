@@ -1,7 +1,7 @@
-// ─── Historical FY tables (FY2021–FY2025) ───────────────────────────────────
+// ─── Historical FY tables (FY2021–FY2026) ───────────────────────────────────
 // Static reference data — these fiscal years are closed/finalized and never
 // change, ported verbatim from visa-bulletin.html's hardcoded <table> markup
-// (FY2026 onward comes from the live API/KV data instead, see page.tsx).
+// (FY2027 onward comes from the live API/KV data instead, see page.tsx).
 // Cell values use the same date-string convention as VisaBulletinMonth
 // ("Current" | ISO date), rendered through the same formatIsoDateToDisplay
 // + cell-color helpers as the live FY2026 table for visual consistency.
@@ -19,6 +19,16 @@ export interface HistoricalFiscalYearTable {
 }
 
 export const HISTORICAL_FY_TABLES: HistoricalFiscalYearTable[] = [
+  {
+    fiscalYear: "FY2026",
+    monthLabels: ["Oct-25","Nov-25","Dec-25","Jan-26","Feb-26","Mar-26","Apr-26","May-26","Jun-26","Jul-26","Aug-26","Sep-26"],
+    tableA: ["2021-07-15", "2021-07-15", "2021-08-01", "2021-09-01", "2021-09-01", "2021-11-01", "2021-11-01", "2022-02-01", "2022-02-01", "2022-03-01", "2022-04-01", "2022-04-01"],
+    tableB: ["2021-12-01", "2021-12-01", "2021-12-01", "2021-12-01", "2021-12-01", "2022-06-22", "2022-08-01", "2022-08-01", "2022-08-01", "2022-08-01", "2022-08-01", "2022-08-01"],
+    latestA: "1-Apr-2022",
+    netDeltaA: "+8m 24d",
+    latestB: "1-Aug-2022",
+    netDeltaB: "+12m 10d",
+  },
   {
     fiscalYear: "FY2025",
     monthLabels: ["Oct-24","Nov-24","Dec-24","Jan-25","Feb-25","Mar-25","Apr-25","May-25","Jun-25","Jul-25","Aug-25","Sep-25"],
@@ -76,17 +86,19 @@ export const HISTORICAL_FY_TABLES: HistoricalFiscalYearTable[] = [
 
 export interface HistoricalIssuanceRow {
   fiscalYear: string;
-  monthlyIssuances: number[]; // 12 entries, Oct..Sep
+  monthlyIssuances: (number | null)[]; // 12 entries, Oct..Sep (null = not yet reported)
   subtotalVietnam: number;
-  globalTotal: number;
+  globalTotal: number | null;
 }
 
 // EW Vietnam issuances per month, ported from visa-bulletin.html's
-// .iss-wrap table (FY2021–FY2025, finalized DOS figures).
+// .iss-wrap table (FY2021–FY2026, finalized DOS figures).
 export const HISTORICAL_ISSUANCE_ROWS: HistoricalIssuanceRow[] = [
   { fiscalYear: "FY2021", monthlyIssuances: [0, 0, 0, 0, 0, 3, 5, 27, 16, 8, 0, 4], subtotalVietnam: 63, globalTotal: 1148 },
   { fiscalYear: "FY2022", monthlyIssuances: [14, 30, 52, 66, 55, 84, 57, 56, 51, 28, 29, 26], subtotalVietnam: 548, globalTotal: 9764 },
   { fiscalYear: "FY2023", monthlyIssuances: [26, 19, 93, 26, 34, 48, 53, 55, 44, 481, 288, 644], subtotalVietnam: 1811, globalTotal: 9969 },
   { fiscalYear: "FY2024", monthlyIssuances: [388, 274, 116, 133, 38, 85, 51, 47, 15, 18, 10, 0], subtotalVietnam: 1175, globalTotal: 9826 },
   { fiscalYear: "FY2025", monthlyIssuances: [242, 62, 71, 42, 45, 40, 41, 34, 18, 2, 64, 18], subtotalVietnam: 679, globalTotal: 10000 },
+  // FY2026 is only partially reported (Oct-Feb); later months are null until DOS publishes them.
+  { fiscalYear: "FY2026", monthlyIssuances: [74, 22, 30, 28, 31, null, null, null, null, null, null, null], subtotalVietnam: 185, globalTotal: null },
 ];
