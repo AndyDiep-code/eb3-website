@@ -55,6 +55,14 @@ export default function VisaBulletinPage() {
           </p>
         </div>
 
+        <div className="mt-3 rounded-card border border-primary/30 bg-primary/5 p-3 text-sm text-text">
+          <p>
+            🆕 <b>VB 01/2027 (ra ngày 22/12/2026):</b> Bảng A giữ <b>01/06/2022</b>, Bảng B tăng lên{" "}
+            <b>01/09/2022</b>. Bulletin 12/2026 có cảnh báo chung về khả năng retrogression trong những
+            tháng tới (không nêu riêng Other Workers) — theo dõi bulletin 02/2027.
+          </p>
+        </div>
+
         <div className="mt-6">
           <VisaBulletinDashboard />
         </div>

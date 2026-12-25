@@ -46,7 +46,7 @@ export default function VisaBulletinGuidePage() {
             <li>• Không phải ngày bắt đầu làm việc — là ngày nộp PERM</li>
           </ul>
           <div className="mt-3 rounded border border-border bg-bg-alt px-3 py-2 text-xs">
-            <strong className="text-text">Ví dụ:</strong> Priority Date của bạn là <strong>01/06/2022</strong>. Visa Bulletin tháng 7/2026 có cutoff date là <strong>01/08/2022</strong>. Vì 01/06/2022 &lt; 01/08/2022, bạn đủ điều kiện tiến hành tháng đó.
+            <strong className="text-text">Ví dụ:</strong> Priority Date của bạn là <strong>01/06/2022</strong>. Visa Bulletin tháng 1/2027 có cutoff date (Bảng B) là <strong>01/09/2022</strong>. Vì 01/06/2022 &lt; 01/09/2022, bạn đủ điều kiện tiến hành tháng đó.
           </div>
         </div>
 

@@ -2,6 +2,7 @@
 
 import {
   AVG_ADVANCE_DAYS,
+  CURRENT_VB_A_LABEL,
   CURRENT_VB_MONTH,
   STEP_TIMES,
   STEPS,
@@ -28,7 +29,7 @@ export function EstimateAlert({
       <div className="flex gap-2.5 rounded-card border border-accent bg-accent/10 p-3 text-sm leading-relaxed text-text">
         <span className="text-lg">🎉</span>
         <div>
-          <b>PD của bạn đã qua VB hiện tại ({CURRENT_VB_MONTH} = 1-Mar-2022)!</b>{" "}
+          <b>PD của bạn đã qua VB hiện tại ({CURRENT_VB_MONTH} = {CURRENT_VB_A_LABEL})!</b>{" "}
           Nếu hồ sơ đã ở bước NVC/DQ, bạn có thể sắp được gọi phỏng vấn. Liên
           hệ agency để xác nhận.
         </div>
@@ -56,7 +57,7 @@ export function EstimateAlert({
       <span className="text-lg">⏳</span>
       <div>
         <b>VB chưa đến lượt bạn.</b> PD của bạn cách VB Bảng A hiện tại
-        (01-Mar-2022) <b>{gapLabel}</b>. Ước tính thời gian chờ thực tế: khoảng{" "}
+        ({CURRENT_VB_A_LABEL}) <b>{gapLabel}</b>. Ước tính thời gian chờ thực tế: khoảng{" "}
         <b>{monthsToWait} tháng</b> nữa (dựa trên tốc độ ~{AVG_ADVANCE_DAYS} ngày
         VB/tháng). Theo dõi VB hàng tháng và chuẩn bị hồ sơ.
       </div>
