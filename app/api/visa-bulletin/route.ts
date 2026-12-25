@@ -3,8 +3,8 @@ import staticFallback from "@/data/visa-bulletin.json";
 import type { VisaBulletinData } from "../../visa-bulletin/types";
 
 // KV key written by .github/workflows/fetch-visa-bulletin.yml's
-// `wrangler kv key put` step (see scripts/fetch-visa-bulletin.py for the
-// fetch+parse logic that produces this JSON).
+// `wrangler kv key put` step (data/visa-bulletin.json is edited by hand; the
+// workflow is manual-only).
 const KV_KEY = "visa-bulletin-data";
 
 // Edge-cache window: data updates at most ~daily (GH Actions cron), so a
