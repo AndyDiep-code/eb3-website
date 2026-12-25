@@ -1,18 +1,24 @@
 // Static section: USCIS I-140 backlog + NVC waiting list for Vietnam (EW3)
 // Data sources:
-//   - USCIS RADP report (I-140 Vietnam FY2014–FY2026 Q1)
+//   - USCIS I-140 by class & country (FY2026 Q4); RADP FY2026 Q1 by country
 //   - DOS Annual Report of the Visa Office FY2024 (Table V & VI)
 //   - DOS NVC Waiting List — EW/Other Workers (travel.state.gov)
 
+// I-140 EW3 approvals by fiscal year the petition was FILED (not by PD).
+// Source: USCIS "I-140 by class and country of birth", FY2026 Q4 release.
+// Figures were relayed from a community post and cross-checked arithmetically
+// (sums/percentages), but not yet against USCIS's original Excel file.
 const I140_EW3_ROWS = [
-  { fy: "FY2022", approved: 521,   note: "" },
-  { fy: "FY2023", approved: 1_636, note: "↑3x so với FY2022" },
-  { fy: "FY2024", approved: 3_277, note: "↑2x so với FY2023" },
-  { fy: "FY2025", approved: 5_339, note: "🔺 Kỷ lục mọi thời đại" },
-  { fy: "FY2026 Q1", approved: 248, note: "3 tháng đầu (Oct–Dec 2025)" },
+  { fy: "FY2022", global: 9_087,  vietnam: 520,   share: 5.72,  note: "" },
+  { fy: "FY2023", global: 11_011, vietnam: 1_627, share: 14.78, note: "↑3x so với FY2022" },
+  { fy: "FY2024", global: 15_065, vietnam: 3_303, share: 21.92, note: "↑2x so với FY2023" },
+  { fy: "FY2025", global: 22_950, vietnam: 7_074, share: 30.82, note: "🔺 Kỷ lục mọi thời đại" },
+  { fy: "FY2026", global: 17_226, vietnam: 6_682, share: 38.79, note: "Chưa chốt — còn 1,983 hồ sơ VN pending/other" },
 ];
 
-const TOTAL_I140_EW3 = 13_799; // cumulative FY2014–FY2026 Q1
+// FY2023–FY2026 totals (excludes spouses/children)
+const TOTAL_GLOBAL_FY23_26 = 66_252;
+const TOTAL_VIETNAM_FY23_26 = 18_686; // 28.2%
 
 // FY2026 Q1: approvals by country of birth (EB3 EW3 only)
 // Source: USCIS RADP FY26 Q1 App-COB sheet
@@ -51,14 +57,18 @@ export function BacklogStats() {
         🇻🇳 I-140 EW3 Được Duyệt Cho Việt Nam — Theo Năm Tài Chính
       </h3>
       <p className="mt-1 text-xs text-text-muted">
-        Tổng cộng FY2014–FY2026 Q1: <b className="text-secondary">{TOTAL_I140_EW3.toLocaleString()}</b> đơn được duyệt
+        Tổng FY2023–FY2026: <b className="text-secondary">{TOTAL_VIETNAM_FY23_26.toLocaleString()}</b> /{" "}
+        {TOTAL_GLOBAL_FY23_26.toLocaleString()} toàn cầu (28,2%) · chưa tính vợ/chồng và con đi kèm. Số liệu tính theo{" "}
+        <b>năm nộp I-140</b>, không theo Priority Date.
       </p>
       <div className="mt-2 overflow-x-auto">
         <table className="w-full border-collapse text-xs">
           <thead>
             <tr className="bg-bg-alt text-text-muted">
               <th className="px-2 py-1.5 text-left font-semibold">Năm</th>
-              <th className="px-2 py-1.5 text-center font-semibold">Được duyệt (EW3)</th>
+              <th className="px-2 py-1.5 text-center font-semibold">Toàn cầu</th>
+              <th className="px-2 py-1.5 text-center font-semibold">Việt Nam</th>
+              <th className="px-2 py-1.5 text-center font-semibold">Tỷ trọng VN</th>
               <th className="px-2 py-1.5 text-left font-semibold">Ghi chú</th>
             </tr>
           </thead>
@@ -66,9 +76,11 @@ export function BacklogStats() {
             {I140_EW3_ROWS.map((row) => (
               <tr key={row.fy} className="border-b border-border last:border-0">
                 <td className="px-2 py-1.5 font-semibold text-text">{row.fy}</td>
+                <td className="px-2 py-1.5 text-center text-text">{row.global.toLocaleString()}</td>
                 <td className="px-2 py-1.5 text-center font-bold text-secondary">
-                  {row.approved.toLocaleString()}
+                  {row.vietnam.toLocaleString()}
                 </td>
+                <td className="px-2 py-1.5 text-center text-text">{row.share.toFixed(2)}%</td>
                 <td className="px-2 py-1.5 text-text-muted">{row.note}</td>
               </tr>
             ))}
@@ -79,6 +91,14 @@ export function BacklogStats() {
         ⚠️ <b>Lưu ý quan trọng:</b> I-140 được duyệt ≠ visa được cấp. Mỗi năm chỉ có
         ~10,000 visa EW toàn cầu. Số đơn được duyệt tích lũy vượt xa quota —
         đây là nguyên nhân tạo ra backlog và priority date.
+      </p>
+
+      <p className="mt-2 rounded border border-primary/30 bg-primary/5 px-3 py-2 text-xs text-text">
+        🏛️ <b>NVC &amp; phỏng vấn TP.HCM (cập nhật 25/12/2026):</b> công cụ IV Scheduling Status
+        hiển thị tháng DQ đang được xếp lịch cho TP.HCM (Employment-Based) là <b>05/2023</b>{" "}
+        (cập nhật 08/12/2026; trước đó 03/2026) — đây là tháng hồ sơ đủ giấy tờ, không phải PD.
+        DOS tạm dừng xếp phỏng vấn visa định cư toàn cầu từ ~25/08/2026; chưa rõ tình trạng gỡ lệnh.
+        Kiểm tra lại trên travel.state.gov.
       </p>
 
       {/* ── FY2026 Q1 global breakdown ── */}

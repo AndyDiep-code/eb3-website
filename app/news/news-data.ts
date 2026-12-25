@@ -28,6 +28,51 @@ export const NEWS_TAGS = [
 
 export const NEWS: NewsItem[] = [
   {
+    title: "Visa Bulletin Tháng 01/2027 — EB-3 EW: Bảng A Đứng Yên, Bảng B Tăng 2 Tháng",
+    date: "22/12/2026",
+    source: "Department of State",
+    tags: ["DOS", "VB", "EB-3"],
+    desc: "EB-3 Other Workers (All Chargeability): Bảng A (Final Action) giữ 01/06/2022; Bảng B (Dates for Filing) tăng từ 01/07/2022 lên 01/09/2022. Bulletin tháng 12/2026 trước đó đã cảnh báo khả năng retrogression trong những tháng tới (cảnh báo chung, không nêu riêng diện Other Workers). USCIS dùng Bảng B cho I-485 trong tháng 01/2027 (chỉ áp dụng cho người đang ở Mỹ).",
+    impact:
+      "Khoảng cách tính từ PD của bạn: trừ Bảng B để biết còn bao lâu NVC mở nộp phí/DS-260, trừ Bảng A để biết còn bao lâu đến lúc được cấp visa. Ví dụ PD 01/12/2024 cách Bảng B 27 tháng. Theo dõi bulletin 02/2027 (thường ra giữa tháng 1).",
+  },
+  {
+    title: "DOL Final Rule: Prevailing Wage Mới — Hiệu Lực 09/02/2027",
+    date: "11/12/2026 (HLực: 09/02/2027)",
+    source: "Department of Labor / Morgan Lewis",
+    tags: ["DOL", "EB-3"],
+    desc: "DOL công bố final rule thay đổi cách tính prevailing wage: mức lương theo từng level tăng (ví dụ Level I từ percentile 17 lên 34). Áp dụng cho H-1B, H-1B1, E-3 và prevailing wage của PERM. Không hồi tố.",
+    impact:
+      "Hồ sơ PERM nộp sau ngày hiệu lực sẽ phải trả mức lương tối thiểu cao hơn; employer cân nhắc thời điểm nộp. Hồ sơ đã nộp trước đó không bị ảnh hưởng.",
+  },
+  {
+    title: "DOL Đề Xuất Cải Tổ PERM (NPRM) — Hạn Góp Ý 19/01/2027",
+    date: "17/11/2026",
+    source: "Department of Labor / Visamind",
+    tags: ["DOL", "EB-3"],
+    desc: "NPRM đề xuất bỏ miễn trừ recruitment của Schedule A, bắt buộc nộp điện tử, mở rộng quyền cấm hoạt động đối với agent và luật sư vi phạm. Hạn góp ý 19/01/2027, chưa có ngày hiệu lực.",
+    impact:
+      "Mới là đề xuất; nếu được thông qua chỉ áp dụng cho hồ sơ nộp mới. Theo dõi kết quả sau hạn góp ý.",
+  },
+  {
+    title: "Tạm Dừng Xếp Lịch Phỏng Vấn Visa Định Cư & Quy Định Public Charge Mới",
+    date: "25/08/2026 (Public charge HLực: 18/09/2026)",
+    source: "Department of State / Newsweek",
+    tags: ["DOS", "NVC", "EB-3"],
+    desc: "Từ khoảng 25/08/2026, DOS tạm dừng xếp phỏng vấn visa định cư trên toàn cầu để huấn luyện nhân viên theo quy định public charge mới (hiệu lực 18/09/2026). Nguồn chưa nêu riêng Việt Nam và chưa rõ tình trạng gỡ lệnh. Theo bài chia sẻ cộng đồng ngày 22/12/2026, Lãnh sự quán TP.HCM chưa mở lại lịch phỏng vấn EB-3 Unskilled.",
+    impact:
+      "Có thể kéo dài thời gian chờ phỏng vấn dù PD đã đến. Kiểm tra trực tiếp trên travel.state.gov; thông tin này cần đối chiếu lại trước khi quyết định.",
+  },
+  {
+    title: "NVC IV Scheduling Status — TP.HCM Employment-Based: Tháng DQ 05/2023",
+    date: "08/12/2026",
+    source: "Department of State / NVC",
+    tags: ["DOS", "NVC"],
+    desc: "Công cụ IV Scheduling Status cho Lãnh sự quán TP.HCM (diện Employment-Based) hiển thị tháng DQ đang được xếp lịch là 05/2023 (trước đó 03/2026). Đây là tháng hồ sơ đủ giấy tờ (DQ), không phải ngày ưu tiên PD.",
+    impact:
+      "Đừng nhầm tháng DQ với PD. Tin 'lịch DQ lùi 34 tháng' đúng với việc con số trên công cụ đổi từ 03/2026 về 05/2023.",
+  },
+  {
     title: "Phân Tích: Quota EW3 Có Tăng Trong Bối Cảnh Thiếu Lao Động Kỷ Lục?",
     date: "07/2026",
     source: "U.S. Chamber of Commerce / DHS / ICE",

@@ -4,10 +4,22 @@
  * importable from both server and client modules.
  */
 
-// Current VB Table A (Jul 2026) = 2022-03-01
+import vbData from "../../data/visa-bulletin.json";
+
+// Latest published VB Table A, read from data/visa-bulletin.json so the tracker
+// never drifts from the Visa Bulletin page (it was hardcoded to Jul-2026 before).
+const latestPublished = [...vbData.months].reverse().find((m) => m.table_a && m.table_a !== "Current");
+const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function formatDmy(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${String(d).padStart(2, "0")}-${MONTH_NAMES[m - 1]}-${y}`;
+}
 // Average advance FY2026: ~1 month per VB month
-export const CURRENT_VB_A = new Date("2022-03-01");
-export const CURRENT_VB_MONTH = "Jul-2026";
+export const CURRENT_VB_A = new Date(latestPublished?.table_a ?? "2022-06-01");
+export const CURRENT_VB_A_LABEL = formatDmy(latestPublished?.table_a ?? "2022-06-01"); // e.g. "01-Jun-2022"
+export const CURRENT_VB_MONTH = latestPublished
+  ? `${latestPublished.label.split("-")[0]}-20${latestPublished.label.split("-")[1]}`
+  : "Jan-2027";
 export const AVG_ADVANCE_DAYS = 30; // ~1 month per VB cycle
 
 export interface TrackerStep {
