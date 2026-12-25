@@ -13,7 +13,7 @@
     "deploy": "npm run sync-public-html && opennextjs-cloudflare build && opennextjs-cloudflare deploy -c wrangler.staging.jsonc"
   },
   "dependencies": {
-    "next": "15.5.31",
+    "next": "16.5.3",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "recharts": "^3.8.1"
