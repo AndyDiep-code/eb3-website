@@ -4,6 +4,7 @@ import { useState } from "react";
 
 export function VbEmailSubscribe() {
   const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState(""); // honeypot: real users never see or fill it
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -17,7 +18,7 @@ export function VbEmailSubscribe() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: email.trim() }),
+        body: JSON.stringify({ email: email.trim(), website }),
       });
       const data = (await res.json()) as { ok?: boolean; error?: string };
 
@@ -55,6 +56,16 @@ export function VbEmailSubscribe() {
         Email miễn phí mỗi tháng khi Priority Date EB-3 EW (ROW) thay đổi.
       </p>
       <form onSubmit={handleSubmit} className="flex gap-2">
+        <input
+          type="text"
+          name="website"
+          value={website}
+          onChange={(e) => setWebsite(e.target.value)}
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          className="hidden"
+        />
         <input
           type="email"
           placeholder="email@example.com"

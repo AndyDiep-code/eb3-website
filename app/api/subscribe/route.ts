@@ -1,60 +1,48 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
+import {
+  EMAIL_RE,
+  MAX_EMAIL_LEN,
+  addSubscriber,
+  isSubscribed,
+  migrateLegacy,
+  normalizeEmail,
+  rateLimited,
+} from "../_lib/subscribers";
 
-declare global {
-  interface CloudflareEnv {
-    EMAIL_SUBSCRIBERS: {
-      get(key: string): Promise<string | null>;
-      put(key: string, value: string): Promise<void>;
-    };
-    VB_ALERT_SECRET: string;
-  }
-}
-
-interface Subscriber {
-  email: string;
-  token: string;
-  subscribedAt: string;
-}
-
-async function hmacToken(email: string, secret: string): Promise<string> {
-  const key = await crypto.subtle.importKey(
-    "raw",
-    new TextEncoder().encode(secret),
-    { name: "HMAC", hash: "SHA-256" },
-    false,
-    ["sign"],
-  );
-  const sig = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(email));
-  return Array.from(new Uint8Array(sig))
-    .map((b) => b.toString(16).padStart(2, "0"))
-    .join("");
-}
+const MAX_SIGNUPS_PER_IP_PER_HOUR = 5;
 
 export async function POST(request: Request) {
   let email: string;
+  let honeypot = "";
   try {
-    const body = (await request.json()) as { email?: string };
-    email = (body.email ?? "").trim().toLowerCase();
+    const body = (await request.json()) as { email?: unknown; website?: unknown };
+    email = typeof body.email === "string" ? normalizeEmail(body.email) : "";
+    honeypot = typeof body.website === "string" ? body.website : "";
   } catch {
     return Response.json({ error: "Invalid JSON" }, { status: 400 });
   }
 
-  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  // Hidden field real users never fill; pretend success to bots.
+  if (honeypot) return Response.json({ ok: true });
+
+  if (!email || email.length > MAX_EMAIL_LEN || !EMAIL_RE.test(email)) {
     return Response.json({ error: "Email không hợp lệ" }, { status: 400 });
   }
 
   const { env } = await getCloudflareContext({ async: true });
+  const kv = env.EMAIL_SUBSCRIBERS;
 
-  const subsRaw = await env.EMAIL_SUBSCRIBERS.get("subscribers");
-  const subscribers: Subscriber[] = subsRaw ? (JSON.parse(subsRaw) as Subscriber[]) : [];
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  if (await rateLimited(kv, ip, MAX_SIGNUPS_PER_IP_PER_HOUR)) {
+    return Response.json({ error: "Quá nhiều yêu cầu. Vui lòng thử lại sau." }, { status: 429 });
+  }
 
-  if (subscribers.some((s) => s.email === email)) {
+  await migrateLegacy(kv);
+
+  if (await isSubscribed(kv, email)) {
     return Response.json({ ok: true, alreadySubscribed: true });
   }
 
-  const token = await hmacToken(email, env.VB_ALERT_SECRET);
-  subscribers.push({ email, token, subscribedAt: new Date().toISOString() });
-
-  await env.EMAIL_SUBSCRIBERS.put("subscribers", JSON.stringify(subscribers));
+  await addSubscriber(kv, email);
   return Response.json({ ok: true });
 }

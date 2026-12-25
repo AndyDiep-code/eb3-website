@@ -72,6 +72,10 @@ def convert_date_token(token):
         return None
 
 
+class ParseError(Exception):
+    """The bulletin page was found but its markup no longer matches our parser."""
+
+
 def parse_vb_table(html, heading_regex):
     """
     Find the Employment-Based table following `heading_regex` (Table A or
@@ -82,7 +86,7 @@ def parse_vb_table(html, heading_regex):
     heading_match = re.search(heading_regex, html, re.IGNORECASE)
     if not heading_match:
         print(f"  WARN heading not found: {heading_regex}", file=sys.stderr)
-        return None
+        raise ParseError(f"VB parse failed for {heading_regex}")
 
     # Scope to the next <table>...</table> after the heading.
     table_match = re.search(
@@ -90,7 +94,7 @@ def parse_vb_table(html, heading_regex):
     )
     if not table_match:
         print(f"  WARN no <table> found after heading: {heading_regex}", file=sys.stderr)
-        return None
+        raise ParseError(f"VB parse failed for {heading_regex}")
 
     table_html = table_match.group(1)
 
@@ -100,7 +104,7 @@ def parse_vb_table(html, heading_regex):
     )
     if not row_match:
         print(f"  WARN 'Other Workers' row not found in table for: {heading_regex}", file=sys.stderr)
-        return None
+        raise ParseError(f"VB parse failed for {heading_regex}")
 
     return convert_date_token(row_match.group(1))
 

@@ -1,24 +1,13 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
 import type { VisaBulletinData } from "../../visa-bulletin/types";
+import { hmacToken, listSubscribers, migrateLegacy, safeEqual } from "../_lib/subscribers";
 
 const RESEND_BATCH_URL = "https://api.resend.com/emails/batch";
 const FROM = "EB3VIET <noreply@eb3viet.com>";
 
-declare global {
-  interface CloudflareEnv {
-    EMAIL_SUBSCRIBERS: {
-      get(key: string): Promise<string | null>;
-      put(key: string, value: string): Promise<void>;
-    };
-    RESEND_API_KEY: string;
-    VB_ALERT_SECRET: string;
-  }
-}
-
-interface Subscriber {
-  email: string;
-  token: string;
-  subscribedAt: string;
+interface Progress {
+  stateId: string;
+  nextIndex: number;
 }
 
 interface LastSentState {
@@ -39,6 +28,10 @@ function formatDate(iso: string | null): string {
   }
 }
 
+function unsubscribeUrl(email: string, token: string): string {
+  return `https://eb3viet.com/api/unsubscribe?email=${encodeURIComponent(email)}&token=${encodeURIComponent(token)}`;
+}
+
 function buildEmailHtml(
   monthLabel: string,
   tableA: string | null,
@@ -48,7 +41,7 @@ function buildEmailHtml(
   email: string,
   token: string,
 ): string {
-  const unsubUrl = `https://eb3viet.com/api/unsubscribe?email=${encodeURIComponent(email)}&token=${encodeURIComponent(token)}`;
+  const unsubUrl = unsubscribeUrl(email, token);
   const aChanged = tableA !== prevTableA;
   const bChanged = tableB !== prevTableB;
 
@@ -103,8 +96,8 @@ function buildEmailHtml(
 export async function POST(request: Request) {
   const { env } = await getCloudflareContext({ async: true });
 
-  const authHeader = request.headers.get("Authorization");
-  if (!authHeader || authHeader !== `Bearer ${env.VB_ALERT_SECRET}`) {
+  const authHeader = request.headers.get("Authorization") ?? "";
+  if (!env.VB_ALERT_SECRET || !safeEqual(authHeader, `Bearer ${env.VB_ALERT_SECRET}`)) {
     return Response.json({ error: "Unauthorized" }, { status: 401 });
   }
 
@@ -121,7 +114,8 @@ export async function POST(request: Request) {
     return Response.json({ skipped: true, reason: "No published VB data" });
   }
 
-  const lastSentRaw = await env.EMAIL_SUBSCRIBERS.get("vb-alert-last-sent");
+  const kv = env.EMAIL_SUBSCRIBERS;
+  const lastSentRaw = await kv.get("vb-alert-last-sent");
   const lastSent: LastSentState | null = lastSentRaw
     ? (JSON.parse(lastSentRaw) as LastSentState)
     : null;
@@ -136,55 +130,91 @@ export async function POST(request: Request) {
     return Response.json({ skipped: true, reason: "No change since last alert" });
   }
 
-  const subsRaw = await env.EMAIL_SUBSCRIBERS.get("subscribers");
-  const subscribers: Subscriber[] = subsRaw ? (JSON.parse(subsRaw) as Subscriber[]) : [];
-
   const newState: LastSentState = {
     month: latestMonth.month,
     tableA: latestMonth.table_a,
     tableB: latestMonth.table_b,
   };
+  const stateId = `${newState.month}|${newState.tableA}|${newState.tableB}`;
+
+  await migrateLegacy(kv);
+  const subscribers = await listSubscribers(kv);
 
   if (subscribers.length === 0) {
-    await env.EMAIL_SUBSCRIBERS.put("vb-alert-last-sent", JSON.stringify(newState));
+    await kv.put("vb-alert-last-sent", JSON.stringify(newState));
     return Response.json({ sent: 0, reason: "No subscribers" });
   }
 
-  const emails = subscribers.map((sub) => ({
-    from: FROM,
-    to: [sub.email],
-    subject: `Visa Bulletin EB-3 EW (ROW) — ${latestMonth.label}`,
-    html: buildEmailHtml(
-      latestMonth.label,
-      latestMonth.table_a,
-      latestMonth.table_b,
-      lastSent?.tableA ?? null,
-      lastSent?.tableB ?? null,
-      sub.email,
-      sub.token,
-    ),
-  }));
-
+  // Resume where a previous, partially failed run for the SAME change stopped,
+  // so a retry never re-mails subscribers who already received this alert.
+  const progressRaw = await kv.get("vb-alert-progress");
+  const progress: Progress | null = progressRaw ? (JSON.parse(progressRaw) as Progress) : null;
+  const start = progress && progress.stateId === stateId ? progress.nextIndex : 0;
+  const BATCH = 100;
   let totalSent = 0;
-  for (let i = 0; i < emails.length; i += 100) {
-    const batch = emails.slice(i, i + 100);
-    const res = await fetch(RESEND_BATCH_URL, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${env.RESEND_API_KEY}`,
-        "Content-Type": "application/json",
-        "User-Agent": "eb3viet/1.0",
-      },
-      body: JSON.stringify(batch),
-    });
-    if (res.ok) {
-      totalSent += batch.length;
-    } else {
-      const err = await res.text();
-      console.error("Resend batch error:", res.status, err);
+
+  for (let i = start; i < subscribers.length; i += BATCH) {
+    const batchEmails = subscribers.slice(i, i + BATCH);
+    const batch = await Promise.all(
+      batchEmails.map(async (email) => {
+        const token = await hmacToken(email, env.VB_ALERT_SECRET);
+        const unsub = unsubscribeUrl(email, token);
+        return {
+          from: FROM,
+          to: [email],
+          subject: `Visa Bulletin EB-3 EW (ROW) — ${latestMonth.label}`,
+          html: buildEmailHtml(
+            latestMonth.label,
+            latestMonth.table_a,
+            latestMonth.table_b,
+            lastSent?.tableA ?? null,
+            lastSent?.tableB ?? null,
+            email,
+            token,
+          ),
+          headers: {
+            "List-Unsubscribe": `<${unsub}>`,
+            "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+          },
+        };
+      }),
+    );
+
+    let res: Response | null = null;
+    try {
+      res = await fetch(RESEND_BATCH_URL, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${env.RESEND_API_KEY}`,
+          "Content-Type": "application/json",
+          "User-Agent": "eb3viet/1.0",
+          // Resend dedupes identical keys, protecting against double-send if
+          // we crash between the API call and saving progress.
+          "Idempotency-Key": `vb-${stateId}-${i}`,
+        },
+        body: JSON.stringify(batch),
+      });
+    } catch (err) {
+      console.error("Resend batch network error:", err);
     }
+
+    if (!res || !res.ok) {
+      if (res) console.error("Resend batch error:", res.status, await res.text());
+      // Keep progress and last-sent untouched; a retry resumes at this batch.
+      return Response.json(
+        { error: "Batch failed; will resume on retry", sent: totalSent, nextIndex: i },
+        { status: 502 },
+      );
+    }
+
+    totalSent += batchEmails.length;
+    await kv.put(
+      "vb-alert-progress",
+      JSON.stringify({ stateId, nextIndex: i + BATCH } satisfies Progress),
+    );
   }
 
-  await env.EMAIL_SUBSCRIBERS.put("vb-alert-last-sent", JSON.stringify(newState));
+  await kv.put("vb-alert-last-sent", JSON.stringify(newState));
+  await kv.delete("vb-alert-progress");
   return Response.json({ sent: totalSent, month: latestMonth.label });
 }

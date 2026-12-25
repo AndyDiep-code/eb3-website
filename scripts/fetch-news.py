@@ -50,7 +50,7 @@ def parse_date(s):
                 "%a, %d %b %Y %H:%M:%S %z", "%Y-%m-%dT%H:%M:%SZ"):
         try:
             return datetime.strptime(s.strip(), fmt).strftime("%Y-%m-%d")
-        except:
+        except ValueError:
             pass
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
@@ -181,8 +181,10 @@ def load_existing(path):
     try:
         with open(path) as f:
             return {x["id"]: x for x in json.load(f).get("items", [])}
-    except:
+    except FileNotFoundError:
         return {}
+    # Any other error (corrupt JSON, bad shape) propagates: better to fail the
+    # job than silently overwrite the accumulated history with a fresh fetch.
 
 def merge(existing, fresh):
     merged = dict(existing)
@@ -209,5 +211,11 @@ gov_fresh = fetch_gov_news()
 gov_existing = load_existing("data/news-uscis.json")
 gov_merged = merge(gov_existing, gov_fresh)
 save("data/news-uscis.json", gov_merged, now)
+
+if not legal_fresh and not gov_fresh:
+    # Both sources empty almost certainly means network/markup breakage, not
+    # "no news today". Fail so the workflow run is flagged.
+    print("ERROR: no items fetched from any source.", file=sys.stderr)
+    sys.exit(1)
 
 print("Done.")

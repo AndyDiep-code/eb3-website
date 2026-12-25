@@ -4,7 +4,6 @@ import { useState, useCallback } from "react";
 import { Layout } from "../components/page-layout";
 import { SIDEBAR_GROUPS } from "../components/sidebar-data";
 import { NetPayPieChart } from "../components/net-pay-pie-chart";
-import type { Metadata } from "next";
 
 const STATES = [
   { name: "Texas (TX) — Không thuế TN", rate: 0 },

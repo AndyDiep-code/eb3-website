@@ -13,8 +13,10 @@ const beVietnamPro = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://eb3viet.com"),
   title: "EB3 Vietnam",
   description: "EB-3 visa guidance and resources for Vietnamese workers.",
+  alternates: { canonical: "./" },
 };
 
 // viewport-fit=cover lets env(safe-area-inset-bottom) return the real iPhone
