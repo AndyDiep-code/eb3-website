@@ -1,4 +1,4 @@
-// Server component — renders the historical FY2021–FY2025 Table A / Table B
+// Server component — renders the historical FY2021–FY2026 Table A / Table B
 // data (static, finalized, ported from visa-bulletin.html's hardcoded
 // markup; see historical-fy-data.ts) plus the EW-Vietnam issuance table.
 // No client fetch needed since this data never changes.
@@ -85,12 +85,12 @@ function IssuanceTable() {
               <td className="px-2 py-1.5 font-semibold text-text">{row.fiscalYear}</td>
               {row.monthlyIssuances.map((count, index) => (
                 <td key={index} className="px-1.5 py-1.5 text-center text-text">
-                  {count}
+                  {count ?? "—"}
                 </td>
               ))}
               <td className="px-1.5 py-1.5 text-center font-bold text-secondary">{row.subtotalVietnam}</td>
               <td className="px-1.5 py-1.5 text-center font-semibold text-primary">
-                {row.globalTotal.toLocaleString()}
+                {row.globalTotal === null ? "—" : row.globalTotal.toLocaleString()}
               </td>
             </tr>
           ))}
@@ -104,7 +104,7 @@ export function HistoricalFyTables() {
   return (
     <section className="mt-6 rounded-card border border-border bg-bg p-4">
       <h2 className="text-base font-semibold text-text">
-        📅 Lịch Sử Visa Bulletin — FY2021–FY2025
+        📅 Lịch Sử Visa Bulletin — FY2021–FY2026
       </h2>
       <p className="mt-1 text-xs text-text-muted">
         Dữ liệu các năm tài chính đã kết thúc, không thay đổi. FY{new Date().getFullYear()}
@@ -117,7 +117,7 @@ export function HistoricalFyTables() {
       </div>
 
       <h3 className="mt-4 text-sm font-semibold text-text">
-        🇻🇳 Visa EW Cấp Cho Việt Nam — Hàng Tháng (FY2021–FY2025)
+        🇻🇳 Visa EW Cấp Cho Việt Nam — Hàng Tháng (FY2021–FY2026)
       </h3>
       <div className="mt-2">
         <IssuanceTable />

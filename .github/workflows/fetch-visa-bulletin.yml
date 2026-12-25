@@ -1,50 +1,24 @@
-name: Fetch Visa Bulletin Data
+name: Publish Visa Bulletin Data
+
+# Manual only. data/visa-bulletin.json is edited by hand (travel.state.gov
+# blocks automated fetches with HTTP 403). After merging a data change, run
+# this workflow to push the JSON to Cloudflare KV (what /api/visa-bulletin
+# serves) and send the subscriber alert email.
 
 on:
-  schedule:
-    - cron: '0 8 * * *'   # Daily 8AM UTC (1hr after news fetch, avoid runner contention)
-  workflow_dispatch:        # Allow manual trigger
+  workflow_dispatch:
 
 concurrency:
   group: data-refresh
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  publish:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    permissions:
-      contents: write
 
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Install poppler-utils (pdftotext)
-        run: sudo apt-get update -y && sudo apt-get install -y poppler-utils
-
-      - name: Fetch visa bulletin data
-        run: python scripts/fetch-visa-bulletin.py
-
-      - name: Commit refreshed data (keeps the static fallback current)
-        run: |
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
-          git add data/visa-bulletin.json
-          if git diff --staged --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git commit -m "chore: update visa bulletin data"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            sleep $((i * 5))
-          done
-          echo "push failed after retries" >&2
-          exit 1
 
       - uses: actions/setup-node@v4
         with:
@@ -52,6 +26,9 @@ jobs:
 
       - name: Install wrangler (pinned, for KV write only)
         run: npm install --no-save wrangler@4.103.0
+
+      - name: Validate JSON
+        run: node -e "const d=require('./data/visa-bulletin.json'); if(!d.fy||!Array.isArray(d.months)) process.exit(1); console.log('FY'+d.fy, d.months.length+' months')"
 
       - name: Write to Cloudflare KV
         env:
