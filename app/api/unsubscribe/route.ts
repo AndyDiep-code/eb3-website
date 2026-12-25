@@ -1,59 +1,52 @@
 import { getCloudflareContext } from "@opennextjs/cloudflare";
+import { hmacToken, migrateLegacy, normalizeEmail, removeSubscriber, safeEqual } from "../_lib/subscribers";
 
-declare global {
-  interface CloudflareEnv {
-    EMAIL_SUBSCRIBERS: {
-      get(key: string): Promise<string | null>;
-      put(key: string, value: string): Promise<void>;
-    };
-    VB_ALERT_SECRET: string;
-  }
+const HTML = { "Content-Type": "text/html;charset=UTF-8", "Cache-Control": "no-store" };
+
+function escapeHtml(s: string): string {
+  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 }
 
-interface Subscriber {
-  email: string;
-  token: string;
-  subscribedAt: string;
-}
-
-async function hmacToken(email: string, secret: string): Promise<string> {
-  const key = await crypto.subtle.importKey(
-    "raw",
-    new TextEncoder().encode(secret),
-    { name: "HMAC", hash: "SHA-256" },
-    false,
-    ["sign"],
-  );
-  const sig = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(email));
-  return Array.from(new Uint8Array(sig))
-    .map((b) => b.toString(16).padStart(2, "0"))
-    .join("");
-}
-
-export async function GET(request: Request) {
-  const url = new URL(request.url);
-  const email = url.searchParams.get("email") ?? "";
+async function verify(url: URL): Promise<{ email: string; token: string } | Response> {
+  const email = normalizeEmail(url.searchParams.get("email") ?? "");
   const token = url.searchParams.get("token") ?? "";
-
   if (!email || !token) {
     return new Response("Link hủy đăng ký không hợp lệ.", { status: 400 });
   }
-
   const { env } = await getCloudflareContext({ async: true });
-
   const expected = await hmacToken(email, env.VB_ALERT_SECRET);
-  if (token !== expected) {
+  if (!safeEqual(token, expected)) {
     return new Response("Token không hợp lệ.", { status: 403 });
   }
+  return { email, token };
+}
 
-  const subsRaw = await env.EMAIL_SUBSCRIBERS.get("subscribers");
-  const subscribers: Subscriber[] = subsRaw ? (JSON.parse(subsRaw) as Subscriber[]) : [];
-  const filtered = subscribers.filter((s) => s.email !== email);
+// GET only shows a confirmation form. Mail scanners and link prefetchers
+// follow GET links automatically, so GET must never change data.
+export async function GET(request: Request) {
+  const url = new URL(request.url);
+  const v = await verify(url);
+  if (v instanceof Response) return v;
 
-  await env.EMAIL_SUBSCRIBERS.put("subscribers", JSON.stringify(filtered));
+  const action = `/api/unsubscribe?email=${encodeURIComponent(v.email)}&token=${encodeURIComponent(v.token)}`;
+  return new Response(
+    `<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Hủy đăng ký</title></head><body style="font-family:sans-serif;text-align:center;padding:60px 20px;"><h2>Hủy đăng ký email Visa Bulletin?</h2><p>${escapeHtml(v.email)}</p><form method="POST" action="${escapeHtml(action)}"><button type="submit" style="padding:10px 24px;font-size:16px;cursor:pointer;">Xác nhận hủy đăng ký</button></form><p><a href="https://eb3viet.com/visa-bulletin">← Về Visa Bulletin</a></p></body></html>`,
+    { headers: HTML },
+  );
+}
+
+// POST performs the unsubscribe: used by the confirmation form and by mail
+// clients' RFC 8058 one-click (List-Unsubscribe-Post) requests.
+export async function POST(request: Request) {
+  const v = await verify(new URL(request.url));
+  if (v instanceof Response) return v;
+
+  const { env } = await getCloudflareContext({ async: true });
+  await migrateLegacy(env.EMAIL_SUBSCRIBERS);
+  await removeSubscriber(env.EMAIL_SUBSCRIBERS, v.email);
 
   return new Response(
-    `<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><title>Đã hủy đăng ký</title><meta http-equiv="refresh" content="3;url=https://eb3viet.com/visa-bulletin"></head><body style="font-family:sans-serif;text-align:center;padding:60px 20px;"><h2>Đã hủy đăng ký thành công.</h2><p>Bạn sẽ không còn nhận email thông báo Visa Bulletin nữa.</p><p><a href="https://eb3viet.com/visa-bulletin">← Về Visa Bulletin</a></p></body></html>`,
-    { headers: { "Content-Type": "text/html;charset=UTF-8" } },
+    `<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Đã hủy đăng ký</title></head><body style="font-family:sans-serif;text-align:center;padding:60px 20px;"><h2>Đã hủy đăng ký thành công.</h2><p>Bạn sẽ không còn nhận email thông báo Visa Bulletin nữa.</p><p><a href="https://eb3viet.com/visa-bulletin">← Về Visa Bulletin</a></p></body></html>`,
+    { headers: HTML },
   );
 }
