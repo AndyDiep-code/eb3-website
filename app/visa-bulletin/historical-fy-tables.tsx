@@ -1,10 +1,36 @@
-// Server component — renders the historical FY2021–FY2026 Table A / Table B
+// Server component — renders the historical FY2021–FY2027 Table A / Table B
 // data (static, finalized, ported from visa-bulletin.html's hardcoded
 // markup; see historical-fy-data.ts) plus the EW-Vietnam issuance table.
 // No client fetch needed since this data never changes.
 
-import { formatIsoDateToDisplay } from "./data-transforms";
-import { HISTORICAL_FY_TABLES, HISTORICAL_ISSUANCE_ROWS } from "./historical-fy-data";
+import vbData from "../../data/visa-bulletin.json";
+import { computeNetDelta, findLatestPublishedDates, formatIsoDateToDisplay } from "./data-transforms";
+import {
+  HISTORICAL_FY_TABLES,
+  HISTORICAL_ISSUANCE_ROWS,
+  type HistoricalFiscalYearTable,
+} from "./historical-fy-data";
+import type { VisaBulletinData } from "./types";
+
+// Current (in-progress) fiscal year, built from the same data/visa-bulletin.json
+// that feeds the live dashboard, so it only has to be edited in one place.
+// Not added to HISTORICAL_FY_TABLES: that array also drives the multi-year
+// chart, which already appends the current FY from live data.
+function buildCurrentFyTable(): HistoricalFiscalYearTable {
+  const data = vbData as VisaBulletinData;
+  const { latestTableA, latestTableB } = findLatestPublishedDates(data.months);
+  return {
+    fiscalYear: `FY${data.fy}`,
+    monthLabels: data.months.map((m) => m.label),
+    tableA: data.months.map((m) => m.table_a),
+    tableB: data.months.map((m) => m.table_b),
+    latestA: formatIsoDateToDisplay(latestTableA),
+    netDeltaA: computeNetDelta(data.carry_over.table_a_prior_sep, latestTableA),
+    latestB: formatIsoDateToDisplay(latestTableB),
+    netDeltaB: computeNetDelta(data.carry_over.table_b_prior_sep, latestTableB),
+    note: "🔄 Năm tài chính hiện tại — các tháng chưa công bố hiển thị “—”.",
+  };
+}
 
 function dateCellClassName(current: string | null, previous: string | null): string {
   if (current === null) return "text-text-muted/50";
@@ -104,14 +130,13 @@ export function HistoricalFyTables() {
   return (
     <section className="mt-6 rounded-card border border-border bg-bg p-4">
       <h2 className="text-base font-semibold text-text">
-        📅 Lịch Sử Visa Bulletin — FY2021–FY2026
+        📅 Lịch Sử Visa Bulletin — FY2021–FY{(vbData as VisaBulletinData).fy}
       </h2>
       <p className="mt-1 text-xs text-text-muted">
-        Dữ liệu các năm tài chính đã kết thúc, không thay đổi. FY{new Date().getFullYear()}
-        {" "}hiện tại xem ở phần biểu đồ phía trên.
+        FY{(vbData as VisaBulletinData).fy} đang diễn ra (cập nhật theo từng bulletin); các năm trước đã kết thúc, không thay đổi.
       </p>
       <div className="mt-3">
-        {HISTORICAL_FY_TABLES.map((table) => (
+        {[buildCurrentFyTable(), ...HISTORICAL_FY_TABLES].map((table) => (
           <FiscalYearTable key={table.fiscalYear} table={table} />
         ))}
       </div>
