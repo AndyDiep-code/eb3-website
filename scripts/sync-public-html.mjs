@@ -3,7 +3,7 @@
 // those routes are served by Next.js and the static file would shadow them
 // (Cloudflare assets html_handling serves about.html at /about, which
 // takes priority over the worker unless listed in run_worker_first).
-import { readdirSync, copyFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
+import { readdirSync, copyFileSync, mkdirSync, rmSync, existsSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = process.cwd();
@@ -41,3 +41,28 @@ for (const name of EXTRA_ROOT_FILES) {
 }
 
 console.log(`sync-public-html: copied ${copied} html files, skipped ${skipped} (have Next.js route), +${extraCount} extra`);
+
+// ─── sitemap.xml ────────────────────────────────────────────────────────────
+// Generated from app/ so new routes can never be forgotten. Written as a
+// static asset (served by Cloudflare assets, no Worker execution) instead of an
+// app/sitemap.ts route handler, which the OpenNext worker cannot serve.
+const SITE = "https://eb3viet.com";
+const EXCLUDE = new Set(["api", "components"]);
+const PRIORITY = { "": 1.0, start: 0.9, "visa-bulletin": 0.9, news: 0.9, guides: 0.8, jobs: 0.8, faq: 0.8, tracker: 0.8, interview: 0.8, documents: 0.8, "case-studies": 0.8 };
+const WEEKLY = new Set(["", "news", "visa-bulletin", "perm-tracker"]);
+
+const routes = readdirSync(join(ROOT, "app"), { withFileTypes: true })
+  .filter((d) => d.isDirectory() && !EXCLUDE.has(d.name) && !/^[_(\[]/.test(d.name) && existsSync(join(ROOT, "app", d.name, "page.tsx")))
+  .map((d) => d.name)
+  .sort();
+
+const urls = ["", ...routes].map((r) => {
+  const loc = r ? `${SITE}/${r}` : `${SITE}/`;
+  const freq = WEEKLY.has(r) ? "weekly" : "monthly";
+  return `  <url><loc>${loc}</loc><changefreq>${freq}</changefreq><priority>${(PRIORITY[r] ?? 0.6).toFixed(1)}</priority></url>`;
+});
+writeFileSync(
+  join(PUBLIC_DIR, "sitemap.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`,
+);
+console.log(`sync-public-html: wrote sitemap.xml with ${urls.length} urls`);
