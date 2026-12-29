@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-28T17:38:13Z",
+  "updated": "2026-12-29T15:42:21Z",
   "items": [
+    {
+      "id": "8006f2532cca",
+      "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
+      "link": "http://www.dol.gov/newsroom/releases/ilab/ilab20261228",
+      "desc": "WASHINGTON – The U.S. Department of Labor today announced the award of $11 million to the University of Rhode Island to combat slave labor and other abusive labor practices in the global seafood supply chain and boost the competitiveness of American fishers.Administered by the de",
+      "date": "2026-12-28",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "5b47015391e4",
+      "title": "US Department of Labor applauds President Trump’s action to protect American workers from corporate offshoring of white-collar jobs",
+      "link": "http://www.dol.gov/newsroom/releases/osec/osec20261228",
+      "desc": "WASHINGTON – On Thursday, President Trump signed a&nbsp;Presidential Memorandum directing the administration to identify presidential authorities available to defend American white-collar jobs from offshoring.&nbsp;“For too long, American jobs have been shipped overseas while Ame",
+      "date": "2026-12-28",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "46e4ec7bd5a1",
+      "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
+      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
+      "desc": "WASHINGTON – The U.S. Department of Labor’s&nbsp;Wage and Hour Division today announced a final rule to address joint employer status under the&nbsp;Fair Labor Standards Act,&nbsp;Family and Medical Leave Act, and&nbsp;Migrant and Seasonal Agricultural Worker Protection Act.&nbsp",
+      "date": "2026-12-28",
+      "source": "DOL",
+      "category": "dol"
+    },
+    {
+      "id": "fc007c787b78",
+      "title": "Brazilian Alien Sentenced to Federal Prison for Wire Fraud and Fraudulent Use of Government Seals - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1J6ODVfcl9vWXpEZmdFMDI1bC1IWG5fMHQ3bXhmNWlSOFRoQnM4R2tUazBSY2pqemFRaGZVVkpTVjc2QTBpQ0pEUE1qY2dlbnl2X2tHNXN2T3hhS3lBbWVfbHpLTUhHakcxUkgwYWZwUkJWVXI2WjhNYktSekI0Q3c2aGJiUjh3UHhkS1dEXzR3VXlJQzhhdFZSaWxLNDhGY0ZYcVl5bG9SRjViVTZoRHFXeU1LUEFfalFWWGkwazBXRkZham5Td3J0SDVydzRHNkhnRFRJYTlSUQ?oc=5",
+      "desc": "",
+      "date": "2026-12-28",
+      "source": "USCIS",
+      "category": "uscis"
+    },
     {
       "id": "753608c0386f",
       "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
@@ -502,42 +538,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaWtGcFN1UVkySFdMMUEyUEdkcHBKQWhUdVg0ZHVQTkNSNDZ2eFhma0xQVmk0WXJBYzhoTTdaS2VCY0V0MTN3N0RmSkVPME1mbGRiZGs1YzQ5c1pubnI4a2RyaXp1bGJnXzA0bmtSUlM5UWtSTm8zcnRhQlUwOE1sdEFaQ3BoblZ5SjhZRldKRXIzQlBTbWd6VnhFVUFUNUR5RmVzYlBBOEJDblJmSUk2cllTZURtUjBUTXdyM1pNMHlUYUFKcDJMZGpRVDdjTnZxVjBLRXZUdGRjdw?oc=5",
       "desc": "",
       "date": "2026-12-08",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "7c114d0e7cd2",
-      "title": "US Department of Labor recovers $414K in back wages for 110 employees denied full pay by Oklahoma City-based jewelry retailer",
-      "link": "http://www.dol.gov/newsroom/releases/whd/whd20261207",
-      "desc": "OKLAHOMA CITY – The U.S. Department of Labor has recovered $414,072 in back wages for 110 employees of Huntington Fine Jewelers Inc. after an investigation found the retailer violated federal minimum wage and overtime laws.&nbsp;The department’s Wage and Hour Division investigate",
-      "date": "2026-12-07",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "7876aeb479b7",
-      "title": "US Department of Labor, IRS, Pension Benefit Guaranty Corp. release information for annual benefits plan report/return filings",
-      "link": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261207",
-      "desc": "WASHINGTON –&nbsp;The U.S. Department of Labor today announced that its Employee Benefits Security Administration joined the Internal Revenue Service and Pension Benefit Guaranty Corp. in releasing&nbsp;informational copies of the 2026 Form 5500, Form 5500-SF, IRS Form 5500-EZ, I",
-      "date": "2026-12-07",
-      "source": "DOL",
-      "category": "dol"
-    },
-    {
-      "id": "096a8536368e",
-      "title": "Additional Form I-765 Categories Available for Online Filing - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkdUUi05WU9vdHRTblNDZURmMUFCcTdzdWR2dnZHblc4WmNxZ2pQTUNJUjBEeHZxQUpaTHhaNTVkVjBwTFZURkprb2ZJdEtZYUh4aGxIUUgxSDRRRzM5dEQ4aGkzR09NMlpGZ1BjMWkzckppQVlnaDhUTTZ3T3RXSFVBY1Y5bXJZalA3YUtqazROblJQbjgzd0JJMnpiYmtBd3NiMmZFem1BQkYteGxkS1hRSVRHVmM?oc=5",
-      "desc": "",
-      "date": "2026-12-07",
-      "source": "USCIS",
-      "category": "uscis"
-    },
-    {
-      "id": "ff504757c363",
-      "title": "G-28, Notice of Entry of Appearance as Attorney or Accredited Representative - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1Zd01pai15WDMzTkZhM2pvd3Q2bUIzZF9PM2tXbDhaZGRLVlRkaWc2RE92cS1MQ2E4NGdDajEzVQ?oc=5",
-      "desc": "",
-      "date": "2026-12-07",
       "source": "USCIS",
       "category": "uscis"
     }
