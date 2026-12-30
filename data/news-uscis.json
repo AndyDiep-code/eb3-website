@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T15:42:21Z",
+  "updated": "2026-12-30T14:58:02Z",
   "items": [
+    {
+      "id": "1d97d1b59f9c",
+      "title": "Green Card Eligibility Categories - USCIS (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90dXpvU0lrcHR1TjNkUXRjWDdIY1lieWlmMzMtNkRKbVEzMG9yX1NtWjRYVmR0N0VEdG14djlmQ3l4VGZfamNLTjNzQWVMRTl2SE90U0E4blB4SUlHZjhJeWRWWUJKLXZFc21hbWJmT2ZhZTRf?oc=5",
+      "desc": "",
+      "date": "2026-12-29",
+      "source": "USCIS",
+      "category": "uscis"
+    },
     {
       "id": "8006f2532cca",
       "title": "US Department of Labor awards $11M to boost competitiveness of American fishers, tackle abusive labor practices on foreign fishing boats",
@@ -531,15 +540,6 @@
       "date": "2026-12-08",
       "source": "DOL",
       "category": "dol"
-    },
-    {
-      "id": "7148a96e37e0",
-      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730 Million ACA Enrollment Fraud Scheme - USCIS (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaWtGcFN1UVkySFdMMUEyUEdkcHBKQWhUdVg0ZHVQTkNSNDZ2eFhma0xQVmk0WXJBYzhoTTdaS2VCY0V0MTN3N0RmSkVPME1mbGRiZGs1YzQ5c1pubnI4a2RyaXp1bGJnXzA0bmtSUlM5UWtSTm8zcnRhQlUwOE1sdEFaQ3BoblZ5SjhZRldKRXIzQlBTbWd6VnhFVUFUNUR5RmVzYlBBOEJDblJmSUk2cllTZURtUjBUTXdyM1pNMHlUYUFKcDJMZGpRVDdjTnZxVjBLRXZUdGRjdw?oc=5",
-      "desc": "",
-      "date": "2026-12-08",
-      "source": "USCIS",
-      "category": "uscis"
     }
   ]
 }
