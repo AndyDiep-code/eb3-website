@@ -20,6 +20,10 @@ const CHECKS = [
   ["/glossary", 200, ["203(g)"]],
   ["/faq", 200, []],
   ["/guides", 200, []],
+  ["/lo-trinh", 200, ["Lộ trình EB-3", "/lo-trinh/ds260"]],
+  ["/lo-trinh/ds260", 200, ["DS-260", "Việc cần làm", "source-bar"]],
+  ["/lo-trinh/perm", 200, ["PERM"]],
+  ["/lo-trinh/khong-co", 404, []],
   ["/api/visa-bulletin", 200, ['"fy":', '"months"']],
   ["/sitemap.xml", 200, ["<urlset", "https://eb3viet.com/visa-bulletin"]],
   ["/robots.txt", 200, ["Sitemap:"]],
@@ -29,7 +33,7 @@ const CHECKS = [
 async function waitReady(timeoutMs) {
   const end = Date.now() + timeoutMs;
   while (Date.now() < end) {
-    try { const r = await fetch(BASE + "/robots.txt"); if (r.status < 600) return; } catch {}
+    try { const r = await fetch(BASE + "/"); if (r.status === 200) { await r.text(); return; } } catch {}
     await new Promise((r) => setTimeout(r, 1000));
   }
   throw new Error("worker did not become ready");
