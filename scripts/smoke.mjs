@@ -18,6 +18,7 @@ const CHECKS = [
   ["/news", 200, []],
   ["/tracker", 200, []],
   ["/glossary", 200, ["203(g)"]],
+  ["/timeline-estimator", 200, ["Timeline Ước Tính"]],
   ["/fact-check", 200, ["Tin đồn đã kiểm tra", "source-bar"]],
   ["/faq", 200, []],
   ["/guides", 200, []],

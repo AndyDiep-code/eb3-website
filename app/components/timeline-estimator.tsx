@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import type { VisaBulletinData } from "../visa-bulletin/types";
 import { buildMovementRate, findLatestPublishedDates } from "../visa-bulletin/data-transforms";
 import { TimelineSteps } from "./timeline-steps";
+import { SCENARIO_DEFS, computeScenarios } from "../lib/scenarios";
 import { GapCardsDisplay, RateCard } from "./timeline-gap-display";
 
 const LS_PD_KEY = "user-priority-date";
@@ -175,6 +176,24 @@ export function TimelineEstimator({ initialData }: { initialData: VisaBulletinDa
                         (~{Math.round(projection.monthsToCurrentRaw!)} tháng nữa)
                       </div>
                     </div>
+
+                    <section aria-labelledby="te-scn" data-testid="scenarios" className="mb-3 rounded-lg border border-border p-3">
+                      <h2 id="te-scn" className="text-xs font-bold text-text">3 kịch bản cho PD của bạn</h2>
+                      <ul className="mt-2 grid grid-cols-3 gap-2 text-center">
+                        {computeScenarios((parseISO(userPD) - parseISO(latestTableA!)) / 86_400_000, rate.avgDaysPerMonth).map((sc) => (
+                          <li key={sc.key} className="rounded-md bg-bg-alt p-2">
+                            <div className="text-[11px] text-text-muted">{sc.label}</div>
+                            <div className="text-sm font-bold text-text">{sc.months === null ? "—" : `~${sc.months} tháng`}</div>
+                          </li>
+                        ))}
+                      </ul>
+                      <ul className="mt-2 list-disc pl-4 text-[10px] text-text-muted">
+                        {SCENARIO_DEFS.map((d) => (<li key={d.key}><b>{d.label}:</b> {d.note}</li>))}
+                      </ul>
+                      <p className="mt-2 text-[10px] text-text-muted">
+                        Đây là ước tính dựa trên tốc độ quá khứ, không phải cam kết. Cutoff có thể đứng yên hoặc lùi (retrogression) bất cứ lúc nào.
+                      </p>
+                    </section>
 
                     <TimelineSteps
                       projectedCurrent={projection.projectedCurrent}

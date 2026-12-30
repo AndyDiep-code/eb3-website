@@ -137,6 +137,17 @@ try {
     await page.close();
   });
 
+  await check("timeline estimator shows 3 scenarios and the retrogression caveat", async () => {
+    const page = await desktop.newPage();
+    await page.goto(BASE + "/timeline-estimator", { waitUntil: "networkidle" });
+    await page.fill("#te-pd-input", "2025-06-01");
+    const box = page.getByTestId("scenarios");
+    await box.waitFor({ timeout: 5000 });
+    const t = await box.innerText();
+    assert(/Chậm/.test(t) && /Trung bình/.test(t) && /Nhanh/.test(t) && /retrogression/.test(t), "scenario text missing: " + t.slice(0, 150));
+    await page.close();
+  });
+
   await browser.close();
 } catch (e) {
   console.log("FAIL harness: " + e.message);
