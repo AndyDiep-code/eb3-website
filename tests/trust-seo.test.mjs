@@ -48,3 +48,13 @@ test("root layout declares Vietnamese and the layout has a skip link", () => {
   assert.match(readFileSync("app/components/page-layout.tsx", "utf8"), /href="#main-content"/);
   assert.match(readFileSync("app/components/page-layout.tsx", "utf8"), /id="main-content"/);
 });
+
+test("every og image referenced in app/ exists at the repo root (so it is served)", async () => {
+  const { readdirSync, readFileSync, existsSync, statSync } = await import("node:fs");
+  const { join } = await import("node:path");
+  const walk = (d) => readdirSync(d).flatMap((n) => { const f = join(d, n); return statSync(f).isDirectory() ? walk(f) : [f]; });
+  const files = walk("app").filter((f) => /\.(tsx?|ts)$/.test(f));
+  const missing = new Set();
+  for (const f of files) for (const m of readFileSync(f, "utf8").matchAll(/eb3viet\.com\/([\w.-]+\.png)/g)) if (!existsSync(m[1])) missing.add(m[1]);
+  assert.deepEqual([...missing], []);
+});

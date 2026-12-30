@@ -28,6 +28,7 @@ const CHECKS = [
   ["/lo-trinh/khong-co", 404, []],
   ["/api/visa-bulletin", 200, ['"fy":', '"months"']],
   ["/sitemap.xml", 200, ["<urlset", "https://eb3viet.com/visa-bulletin"]],
+  ["/og-image.png", 200, []],
   ["/robots.txt", 200, ["Sitemap:"]],
   ["/this-route-does-not-exist", 404, []],
 ];
