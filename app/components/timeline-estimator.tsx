@@ -102,7 +102,7 @@ export function TimelineEstimator({ initialData }: { initialData: VisaBulletinDa
         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-primary text-xs text-white">
           🗓️
         </span>
-        <span className="text-sm font-bold text-text">Timeline Ước Tính Phỏng Vấn</span>
+        <h1 className="text-sm font-bold text-text">Timeline Ước Tính Phỏng Vấn</h1>
         <span className="ml-auto text-[10px] text-text-muted">EB-3 · Vietnam · Lãnh Sự Quán</span>
       </div>
 
