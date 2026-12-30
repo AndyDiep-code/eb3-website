@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Layout } from "./components/page-layout";
 import { SIDEBAR_GROUPS } from "./components/sidebar-data";
 import { Hero } from "./components/hero";
+import { AlertStrip } from "./components/alert-strip";
 import { JourneyRail } from "./components/journey-rail";
 import { VbHomeDashboard } from "./components/vb-home-dashboard";
 import { PermHomeWidget } from "./components/perm-home-widget";
@@ -46,6 +47,7 @@ export default function Home() {
   return (
     <Layout sidebarGroups={SIDEBAR_GROUPS}>
       <div className="flex w-full flex-col gap-6">
+        <AlertStrip months={(staticVbData as VisaBulletinData).months} updated={(staticVbData as VisaBulletinData).updated} />
         <Hero />
 
         {/* Personalized next steps — reads journey stage from localStorage */}

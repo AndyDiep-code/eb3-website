@@ -9,7 +9,9 @@ import { join } from "node:path";
 const ROOT = process.cwd();
 const PUBLIC_DIR = join(ROOT, "public");
 
-const EXTRA_ROOT_FILES = ["ads.txt", "robots.txt"];
+// Root-level images (og-*.png etc.) are referenced by absolute URLs in metadata.
+const ROOT_IMAGES = readdirSync(ROOT).filter((n) => /\.(png|jpe?g|webp|ico|svg)$/i.test(n));
+const EXTRA_ROOT_FILES = ["ads.txt", "robots.txt", ...ROOT_IMAGES];
 
 rmSync(PUBLIC_DIR, { recursive: true, force: true });
 mkdirSync(PUBLIC_DIR);
