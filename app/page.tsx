@@ -10,7 +10,6 @@ import type { VisaBulletinData } from "./visa-bulletin/types";
 import { PdCalculator } from "./components/pd-calculator";
 import { NewsPreview } from "./components/news-preview";
 import { LinksGrid } from "./components/links-grid";
-import { SiteDirectory } from "./components/site-directory";
 import { VbEmailSubscribe } from "./components/vb-email-subscribe";
 
 export const metadata: Metadata = {
@@ -63,9 +62,6 @@ export default function Home() {
 
         {/* Interactive priority date calculator — persists to localStorage */}
         <PdCalculator />
-
-        {/* Full site directory — every page visible at a glance */}
-        <SiteDirectory />
 
         {/* News + external tools */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">

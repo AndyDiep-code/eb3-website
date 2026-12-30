@@ -24,5 +24,11 @@ jobs:
       - run: npm ci
       - name: Typecheck
         run: npx tsc --noEmit
+      - name: Unit tests
+        run: npm test
       - name: Build (Next.js)
         run: npm run sync-public-html && npx next build
+      - name: Build (Cloudflare worker bundle)
+        run: npx opennextjs-cloudflare build
+      - name: Smoke test in the Worker runtime
+        run: npm run smoke

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Layout } from "../components/page-layout";
 import { SIDEBAR_GROUPS } from "../components/sidebar-data";
+import { SourceBar } from "../components/source-bar";
 
 export const metadata: Metadata = {
   title: "Hướng Dẫn Điền Đơn DS-260 — Từng Phần, Lỗi Thường Gặp | EB3VIET",
@@ -25,6 +26,7 @@ export default function DS260GuidePage() {
     <Layout sidebarGroups={SIDEBAR_GROUPS}>
       <div className="w-full">
         <h1 className="text-2xl font-bold text-text">📝 Hướng Dẫn Điền DS-260</h1>
+        <SourceBar sources={["travel.state.gov", "CEAC"]} reviewed="2026-12-30" confidence="official" />
         <p className="mt-2 text-text-muted">
           Đơn visa online cho immigrant visa · Từng phần · Lỗi thường gặp · Cách tránh 221(g)
         </p>

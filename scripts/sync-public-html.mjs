@@ -9,7 +9,7 @@ import { join } from "node:path";
 const ROOT = process.cwd();
 const PUBLIC_DIR = join(ROOT, "public");
 
-const EXTRA_ROOT_FILES = ["ads.txt"];
+const EXTRA_ROOT_FILES = ["ads.txt", "robots.txt"];
 
 rmSync(PUBLIC_DIR, { recursive: true, force: true });
 mkdirSync(PUBLIC_DIR);

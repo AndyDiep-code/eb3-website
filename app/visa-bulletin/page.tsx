@@ -5,6 +5,7 @@ import { VisaBulletinDashboard } from "./visa-bulletin-dashboard";
 import { HistoricalFyTables } from "./historical-fy-tables";
 import { BacklogStats } from "./backlog-stats";
 import { VbEmailSubscribe } from "../components/vb-email-subscribe";
+import { SourceBar } from "../components/source-bar";
 
 export const metadata: Metadata = {
   title: "Visa Bulletin EB-3 EW (ROW) | EB3VIET",
@@ -46,6 +47,7 @@ export default function VisaBulletinPage() {
         <p className="mt-2 text-text-muted">
           Bảng A · Bảng B · Thống kê EW Việt Nam · FY2021–nay
         </p>
+        <SourceBar sources={["U.S. Department of State (Visa Bulletin)", "USCIS", "NVC"]} reviewed="2026-12-30" confidence="official" />
 
         <div className="mt-3 rounded-card border border-secondary/40 bg-secondary/10 p-3 text-sm text-text">
           <p>
