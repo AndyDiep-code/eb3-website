@@ -158,6 +158,14 @@ try {
     await page.close();
   });
 
+  await check("home shows next-bulletin card with the 'not official' caveat", async () => {
+    const page = await desktop.newPage();
+    await page.goto(BASE + "/", { waitUntil: "networkidle" });
+    const t = await page.getByTestId("next-bulletin").innerText();
+    assert(/Visa Bulletin tháng \d{2}\/\d{4}/.test(t) && /không phải lịch chính thức/.test(t), "card text wrong: " + t.slice(0, 120));
+    await page.close();
+  });
+
   await browser.close();
 } catch (e) {
   console.log("FAIL harness: " + e.message);
