@@ -1,6 +1,7 @@
 import { Layout } from "../components/page-layout";
 import { SIDEBAR_GROUPS } from "../components/sidebar-data";
 import { SourceBar } from "../components/source-bar";
+import { ShareButton } from "../components/share-button";
 import { buildMetadata } from "../lib/seo";
 import { FACT_CHECKS, FACT_CHECK_REVIEWED, VERDICT_LABEL } from "../lib/fact-check";
 
@@ -19,6 +20,7 @@ export default function FactCheckPage() {
           Tin lan nhanh trên TikTok và Facebook thường chưa có nguồn. Mỗi mục dưới đây ghi rõ kết quả đối chiếu và việc nên làm.
         </p>
         <SourceBar sources={["NVC", "travel.state.gov", "USCIS", "cộng đồng EB3"]} reviewed={FACT_CHECK_REVIEWED} confidence="unverified" />
+        <div className="mt-3"><ShareButton title="Tin đồn EB-3 đã kiểm tra" path="/fact-check" /></div>
         <ul className="mt-6 flex flex-col gap-4">
           {FACT_CHECKS.map((f) => (
             <li key={f.id} id={f.id} className="rounded-card border border-border bg-bg p-4">

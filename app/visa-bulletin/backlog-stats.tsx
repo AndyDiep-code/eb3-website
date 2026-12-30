@@ -61,6 +61,17 @@ export function BacklogStats() {
         {TOTAL_GLOBAL_FY23_26.toLocaleString()} toàn cầu (28,2%) · chưa tính vợ/chồng và con đi kèm. Số liệu tính theo{" "}
         <b>năm nộp I-140</b>, không theo Priority Date.
       </p>
+      <ul data-testid="i140-bars" aria-label="Biểu đồ I-140 EW3 của Việt Nam theo năm nộp" className="mt-3 flex flex-col gap-1.5">
+        {I140_EW3_ROWS.map((row) => (
+          <li key={row.fy} className="flex items-center gap-2 text-xs">
+            <span className="w-14 shrink-0 font-semibold text-text">{row.fy}</span>
+            <span className="h-4 flex-1 overflow-hidden rounded bg-bg-alt" role="img" aria-label={`${row.fy}: ${row.vietnam.toLocaleString()} hồ sơ Việt Nam, ${row.share}% toàn cầu`}>
+              <span className="block h-full rounded bg-secondary" style={{ width: `${(row.vietnam / Math.max(...I140_EW3_ROWS.map((r) => r.vietnam))) * 100}%` }} />
+            </span>
+            <span className="w-24 shrink-0 text-right text-text-muted">{row.vietnam.toLocaleString()} ({row.share.toFixed(0)}%)</span>
+          </li>
+        ))}
+      </ul>
       <div className="mt-2 overflow-x-auto">
         <table className="w-full border-collapse text-xs">
           <thead>

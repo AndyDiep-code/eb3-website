@@ -23,7 +23,7 @@ const CHECKS = [
   ["/faq", 200, []],
   ["/guides", 200, []],
   ["/lo-trinh", 200, ["Lộ trình EB-3", "/lo-trinh/ds260"]],
-  ["/lo-trinh/ds260", 200, ["DS-260", "Việc cần làm", "source-bar"]],
+  ["/lo-trinh/ds260", 200, ["data-testid=\"share\"", "DS-260", "Việc cần làm", "source-bar"]],
   ["/lo-trinh/perm", 200, ["PERM"]],
   ["/lo-trinh/khong-co", 404, []],
   ["/api/visa-bulletin", 200, ['"fy":', '"months"']],
