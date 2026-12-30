@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { Layout } from "../components/page-layout";
 import { SIDEBAR_GROUPS } from "../components/sidebar-data";
 import { SourceBar } from "../components/source-bar";
+import { ShareButton } from "../components/share-button";
 import { StageChecklist } from "../components/stage-checklist";
 import { STAGES, getStage, neighbours } from "../lib/stages";
 
@@ -24,6 +25,7 @@ export function StageView({ slug }: { slug: string }) {
         <h1 className="mt-1 text-2xl font-bold text-text sm:text-3xl">{stage.title}</h1>
         <p className="mt-2 max-w-2xl text-text-muted">{stage.summary}</p>
         <SourceBar sources={stage.sources} reviewed={stage.reviewed} confidence={stage.confidence} />
+        <div className="mt-3"><ShareButton title={stage.title} path={`/lo-trinh/${stage.slug}`} /></div>
 
         {stage.warning ? (
           <div role="note" className="mt-4 rounded-card border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200">

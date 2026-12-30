@@ -148,6 +148,16 @@ try {
     await page.close();
   });
 
+  await check("glossary tooltips, share button and I-140 bars render", async () => {
+    const page = await desktop.newPage();
+    await page.goto(BASE + "/lo-trinh/ds260", { waitUntil: "networkidle" });
+    assert((await page.locator("main abbr[title]").count()) > 0, "no glossary abbr on stage page");
+    assert((await page.getByTestId("share").count()) === 1, "share control missing");
+    await page.goto(BASE + "/visa-bulletin", { waitUntil: "networkidle" });
+    assert((await page.getByTestId("i140-bars").locator("li").count()) >= 4, "I-140 bars missing");
+    await page.close();
+  });
+
   await browser.close();
 } catch (e) {
   console.log("FAIL harness: " + e.message);

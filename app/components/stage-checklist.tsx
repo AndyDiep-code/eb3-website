@@ -1,5 +1,6 @@
 "use client";
 
+import { Annotated } from "./annotated";
 import { useEffect, useState } from "react";
 import { TASK_STORAGE_KEY, parseDone, stageProgress, type Stage } from "../lib/stages";
 
@@ -77,7 +78,7 @@ export function StageChecklist({ stage }: { stage: Stage }) {
                 <span className={`block font-semibold ${done[task.id] ? "text-text-muted line-through" : "text-text"}`}>
                   {task.title}
                 </span>
-                <span className="block text-sm text-text-muted">{task.detail}</span>
+                <span className="block text-sm text-text-muted"><Annotated text={task.detail} /></span>
               </span>
             </label>
             {task.href ? (
