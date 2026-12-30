@@ -40,6 +40,10 @@ try {
   const desktop = await browser.newContext({ viewport: { width: 1280, height: 800 }, locale: "vi-VN" });
   const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: "vi-VN" });
 
+  // Third-party ad/analytics scripts are out of scope (AdSense throws its own TagError).
+  const BLOCK = /googlesyndication|doubleclick|googletagmanager|google-analytics|adservice/;
+  for (const c of [desktop, mobile]) await c.route((u) => BLOCK.test(u.href), (r) => r.abort());
+
   for (const [label, ctx] of [["desktop", desktop], ["mobile", mobile]]) {
     for (const path of PAGES) {
       await check(`${label} ${path}: no console/page errors, single h1, no horizontal overflow`, async () => {
