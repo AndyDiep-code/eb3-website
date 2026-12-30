@@ -13,7 +13,7 @@ const BASE = urlArg > -1 ? process.argv[urlArg + 1] : `http://localhost:${PORT}`
 
 /** [path, expected status, [substrings that must appear in the body]] */
 const CHECKS = [
-  ["/", 200, ['lang="vi"', "EB3VIET", "skip-link"]],
+  ["/", 200, ['lang="vi"', "EB3VIET", "skip-link", 'aria-label="Điều hướng chính"', "Điều hướng nhanh"]],
   ["/visa-bulletin", 200, ["Visa Bulletin", "source-bar", "Nguồn:"]],
   ["/news", 200, []],
   ["/tracker", 200, []],

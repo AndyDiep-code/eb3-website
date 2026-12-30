@@ -63,4 +63,22 @@ export const SEARCH_INDEX: SearchEntry[] = [
   // Bằng Lái Xe
   { href: "/dmv", title: "Ôn Thi Bằng Lái", group: "Bằng Lái Xe", description: "Ôn thi bằng lái xe, thi thử, luật giao thông, biển báo" },
   { href: "/bmv", title: "BMV Theo Tiểu Bang", group: "Bằng Lái Xe", description: "Thủ tục lấy bằng lái theo từng tiểu bang, tài liệu cần thiết" },
+
+  // Bổ sung — các trang trước đây chưa có trong chỉ mục tìm kiếm
+  { href: "/lo-trinh", title: "Lộ Trình 7 Giai Đoạn", group: "Lộ trình", description: "Từ chọn agency, PERM, I-140, chờ Visa Bulletin, DS-260, phỏng vấn đến sang Mỹ; danh sách việc cần làm từng giai đoạn" },
+  { href: "/visa-bulletin-guide", title: "Cách Đọc Visa Bulletin", group: "Theo Dõi", description: "Bảng A và Bảng B, Final Action, Dates for Filing, Current, retrogression" },
+  { href: "/ds260-guide", title: "Hướng Dẫn DS-260", group: "Lộ trình", description: "Điền đơn xin visa định cư DS-260 trên CEAC, từng phần" },
+  { href: "/pre-departure-guide", title: "Chuẩn Bị Trước Khi Bay", group: "Lộ trình", description: "Giấy tờ, hành lý, tiền mặt và việc cần làm trước khi sang Mỹ" },
+  { href: "/timeline-estimator", title: "Timeline Ước Tính", group: "Công cụ", description: "Ước tính thời gian Priority Date đến lượt dựa trên Visa Bulletin" },
+  { href: "/salary-guide", title: "Bảng Lương Theo Ngành", group: "Công cụ", description: "Mức lương điển hình theo ngành nghề phổ biến EB-3, dữ liệu BLS" },
+  { href: "/savings-projector", title: "Tính Tiết Kiệm", group: "Công cụ", description: "Dự phóng số tiền tiết kiệm theo lương và chi phí sinh hoạt" },
+  { href: "/ssn-guide", title: "Đăng Ký SSN", group: "Cuộc sống ở Mỹ", description: "Xin số an sinh xã hội sau khi đến Mỹ" },
+  { href: "/state-medicaid-guide", title: "Medicaid Theo Tiểu Bang", group: "Cuộc sống ở Mỹ", description: "Điều kiện Medicaid và CHIP theo từng tiểu bang" },
+  { href: "/banking-guide", title: "Mở Tài Khoản Ngân Hàng", group: "Cuộc sống ở Mỹ", description: "Mở tài khoản, chọn ngân hàng, bắt đầu xây credit" },
+  { href: "/community-guide", title: "Cộng Đồng & Tâm Lý", group: "Cuộc sống ở Mỹ", description: "Hòa nhập, sức khỏe tinh thần, tìm cộng đồng người Việt" },
+  { href: "/tax-first-year", title: "Thuế Năm Đầu (Dual-Status)", group: "Cuộc sống ở Mỹ", description: "Khai thuế năm đầu tiên khi vừa nhập cảnh, dual-status" },
+  { href: "/career-guide", title: "Phát Triển Nghề Nghiệp", group: "Cuộc sống ở Mỹ", description: "Nâng cấp kỹ năng, đổi việc, thăng tiến sau khi có thẻ xanh" },
+  { href: "/advance-parole", title: "Du Lịch — I-131 AP", group: "Cuộc sống ở Mỹ", description: "Advance Parole, đi du lịch khi I-485 đang chờ" },
+  { href: "/renewal-guide", title: "Gia Hạn EAD & Thẻ Xanh", group: "Cuộc sống ở Mỹ", description: "Thời điểm và cách gia hạn EAD, thẻ xanh (I-90)" },
+  { href: "/privacy", title: "Quyền Riêng Tư", group: "Về EB3VIET", description: "Chính sách quyền riêng tư và dữ liệu lưu trên máy" },
 ];
