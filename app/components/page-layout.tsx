@@ -6,6 +6,7 @@ import { Sidebar, type SidebarGroup } from "./sidebar";
 import { VbUpdateBanner } from "./vb-update-banner";
 import { GlobalSearch } from "./global-search";
 import { MobileBottomNav } from "./mobile-bottom-nav";
+import { SiteHeader } from "./site-header";
 
 const ADSENSE_CLIENT_ID = "ca-pub-7593939544196063";
 
@@ -31,7 +32,10 @@ export function Layout({ children, sidebarGroups }: LayoutProps) {
   }, []);
 
   return (
-    <div className="flex min-h-screen flex-col md:flex-row">
+    <div className="flex min-h-screen flex-col">
+      <a href="#main-content" className="skip-link">
+        Bỏ qua điều hướng, đến nội dung chính
+      </a>
       {/* Mobile top bar — matches sidebar gradient */}
       <header className="flex items-center justify-between bg-gradient-to-r from-[#162e51] to-blue-700 px-4 py-3 md:hidden">
         <a href="/" className="flex items-center gap-2">
@@ -52,6 +56,8 @@ export function Layout({ children, sidebarGroups }: LayoutProps) {
 
       <GlobalSearch open={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
 
+      <SiteHeader onSearchOpen={() => setIsSearchOpen(true)} />
+
       <Sidebar
         groups={sidebarGroups}
         isOpen={isSidebarOpen}
@@ -59,7 +65,7 @@ export function Layout({ children, sidebarGroups }: LayoutProps) {
         onSearchOpen={() => setIsSearchOpen(true)}
       />
 
-      <main className="flex-1 bg-bg-alt">
+      <main id="main-content" tabIndex={-1} className="flex-1 bg-bg-alt focus:outline-none">
         <VbUpdateBanner />
         {/* pb-16 on mobile reserves space above the fixed bottom nav bar */}
         <div className="mx-auto w-full max-w-7xl px-4 py-6 pb-20 md:px-8 md:py-8 md:pb-8">{children}</div>

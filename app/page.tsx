@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Layout } from "./components/page-layout";
 import { SIDEBAR_GROUPS } from "./components/sidebar-data";
 import { Hero } from "./components/hero";
-import { JourneyNextSteps } from "./components/journey-next-steps";
+import { JourneyRail } from "./components/journey-rail";
 import { VbHomeDashboard } from "./components/vb-home-dashboard";
 import { PermHomeWidget } from "./components/perm-home-widget";
 import staticVbData from "../data/visa-bulletin.json";
@@ -10,7 +10,6 @@ import type { VisaBulletinData } from "./visa-bulletin/types";
 import { PdCalculator } from "./components/pd-calculator";
 import { NewsPreview } from "./components/news-preview";
 import { LinksGrid } from "./components/links-grid";
-import { SiteDirectory } from "./components/site-directory";
 import { VbEmailSubscribe } from "./components/vb-email-subscribe";
 
 export const metadata: Metadata = {
@@ -50,7 +49,7 @@ export default function Home() {
         <Hero />
 
         {/* Personalized next steps — reads journey stage from localStorage */}
-        <JourneyNextSteps />
+        <JourneyRail />
 
         {/* Live Visa Bulletin dashboard — first thing users see */}
         <VbHomeDashboard initialData={staticVbData as VisaBulletinData} />
@@ -63,9 +62,6 @@ export default function Home() {
 
         {/* Interactive priority date calculator — persists to localStorage */}
         <PdCalculator />
-
-        {/* Full site directory — every page visible at a glance */}
-        <SiteDirectory />
 
         {/* News + external tools */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">

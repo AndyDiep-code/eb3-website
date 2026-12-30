@@ -24,7 +24,7 @@
 /* Base typography reset — ensures consistent reading size across all pages */
 @layer base {
   html {
-    font-size: 15px;
+    font-size: 16px;
   }
   h1, h2, h3, h4, h5, h6 {
     text-wrap: balance;
@@ -105,4 +105,27 @@
   div[id^="google-auto-placed"] {
     bottom: calc(60px + env(safe-area-inset-bottom)) !important;
   }
+}
+
+/* Keyboard focus: always visible (WCAG 2.4.7). */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Skip link: hidden until focused. */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #162e51;
+  color: #fff;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 8px;
 }

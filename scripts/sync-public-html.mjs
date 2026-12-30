@@ -9,7 +9,7 @@ import { join } from "node:path";
 const ROOT = process.cwd();
 const PUBLIC_DIR = join(ROOT, "public");
 
-const EXTRA_ROOT_FILES = ["ads.txt"];
+const EXTRA_ROOT_FILES = ["ads.txt", "robots.txt"];
 
 rmSync(PUBLIC_DIR, { recursive: true, force: true });
 mkdirSync(PUBLIC_DIR);
@@ -56,7 +56,18 @@ const routes = readdirSync(join(ROOT, "app"), { withFileTypes: true })
   .map((d) => d.name)
   .sort();
 
-const urls = ["", ...routes].map((r) => {
+// Nested static routes (app/lo-trinh/<stage>/page.tsx).
+const nested = [];
+for (const parent of ["lo-trinh"]) {
+  const dir = join(ROOT, "app", parent);
+  if (!existsSync(dir)) continue;
+  for (const d of readdirSync(dir, { withFileTypes: true })) {
+    if (d.isDirectory() && existsSync(join(dir, d.name, "page.tsx"))) nested.push(`${parent}/${d.name}`);
+  }
+}
+const allRoutes = [...routes, ...nested].sort();
+
+const urls = ["", ...allRoutes].map((r) => {
   const loc = r ? `${SITE}/${r}` : `${SITE}/`;
   const freq = WEEKLY.has(r) ? "weekly" : "monthly";
   return `  <url><loc>${loc}</loc><changefreq>${freq}</changefreq><priority>${(PRIORITY[r] ?? 0.6).toFixed(1)}</priority></url>`;

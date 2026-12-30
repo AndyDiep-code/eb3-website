@@ -25,3 +25,4 @@ worker-configuration.d.ts
 # hand-edited. See that script's header comment for why this exists.
 public/
 __pycache__/
+e2e-shots/

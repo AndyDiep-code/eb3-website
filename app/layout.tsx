@@ -34,8 +34,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={beVietnamPro.variable}>
-      <body className="font-sans bg-bg text-text text-sm leading-relaxed antialiased">{children}</body>
+    <html lang="vi" className={beVietnamPro.variable}>
+      <body className="font-sans bg-bg text-text text-base leading-relaxed antialiased">{children}</body>
     </html>
   );
 }

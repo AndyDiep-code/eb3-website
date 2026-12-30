@@ -4,6 +4,7 @@ import { SIDEBAR_GROUPS } from "../components/sidebar-data";
 import { NewsContent } from "./news-content";
 import legalNewsData from "../../data/news-legal.json";
 import govNewsData from "../../data/news-uscis.json";
+import { SourceBar } from "../components/source-bar";
 
 export const metadata: Metadata = {
   title: "Tin Tức Di Trú EB-3 | EB3VIET",
@@ -40,6 +41,7 @@ export default function NewsPage() {
     <Layout sidebarGroups={SIDEBAR_GROUPS}>
       <div className="w-full">
         <h1 className="text-2xl font-bold text-text">📰 Tin Tức & Cập Nhật</h1>
+        <SourceBar sources={["USCIS", "DOL", "DOS", "hãng luật"]} reviewed="2026-12-30" confidence="community" />
         <p className="mt-2 text-text-muted">
           Chính sách EB-3 · Pháp luật & Cộng đồng · USCIS & DOL
         </p>

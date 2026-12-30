@@ -24,5 +24,22 @@ jobs:
       - run: npm ci
       - name: Typecheck
         run: npx tsc --noEmit
+      - name: Unit tests
+        run: npm test
       - name: Build (Next.js)
         run: npm run sync-public-html && npx next build
+      - name: Build (Cloudflare worker bundle)
+        run: npx opennextjs-cloudflare build
+      - name: Smoke test in the Worker runtime
+        run: npm run smoke
+      - name: Install browser for e2e
+        run: npx playwright install --with-deps chromium
+      - name: Browser tests (desktop + mobile) in the Worker runtime
+        run: node tests/e2e/browser.mjs --shots e2e-shots
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: e2e-shots
+          retention-days: 7

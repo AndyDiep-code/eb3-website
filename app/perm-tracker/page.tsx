@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Layout } from "../components/page-layout";
 import { SIDEBAR_GROUPS } from "../components/sidebar-data";
 import permProcessingTimes from "../../data/perm-processing-times.json";
+import { SourceBar } from "../components/source-bar";
 
 export const metadata: Metadata = {
   title: "Theo Dõi PERM — EB3 Vietnam",
@@ -76,6 +77,7 @@ export default function PermTrackerPage() {
     <Layout sidebarGroups={SIDEBAR_GROUPS}>
       <div className="w-full">
         <h1 className="text-2xl font-bold text-text">📊 Theo Dõi PERM</h1>
+        <SourceBar sources={["U.S. Department of Labor (FLAG)"]} reviewed="2026-12-30" confidence="official" />
 
         {/* Disclaimer — must be visible without scrolling, placed immediately
             under the title, before any data. */}
