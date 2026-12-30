@@ -154,6 +154,7 @@ export const NAV_SECTIONS: NavSection[] = [
           { label: "FAQ", href: "/faq" },
           { label: "Thuật Ngữ", href: "/glossary" },
           { label: "Cảnh Báo Lừa Đảo", href: "/scam-warning" },
+          { label: "Tin Đồn Đã Kiểm Tra", href: "/fact-check" },
         ],
       },
       {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Layout } from "./components/page-layout";
 import { SIDEBAR_GROUPS } from "./components/sidebar-data";
 import { Hero } from "./components/hero";
-import { JourneyNextSteps } from "./components/journey-next-steps";
+import { JourneyRail } from "./components/journey-rail";
 import { VbHomeDashboard } from "./components/vb-home-dashboard";
 import { PermHomeWidget } from "./components/perm-home-widget";
 import staticVbData from "../data/visa-bulletin.json";
@@ -49,7 +49,7 @@ export default function Home() {
         <Hero />
 
         {/* Personalized next steps — reads journey stage from localStorage */}
-        <JourneyNextSteps />
+        <JourneyRail />
 
         {/* Live Visa Bulletin dashboard — first thing users see */}
         <VbHomeDashboard initialData={staticVbData as VisaBulletinData} />

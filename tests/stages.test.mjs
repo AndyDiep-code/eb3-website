@@ -80,3 +80,17 @@ test("sitemap lists every stage page and the index", () => {
   assert.ok(xml.includes("https://eb3viet.com/lo-trinh<"), "index");
   for (const s of STAGES) assert.ok(xml.includes(`https://eb3viet.com/lo-trinh/${s.slug}<`), s.slug);
 });
+
+test("fact-check items are well-formed and unique", async () => {
+  const src = (await import("node:fs")).readFileSync(new URL("../app/lib/fact-check.ts", import.meta.url), "utf8");
+  const ids = [...src.matchAll(/id: "([^"]+)"/g)].map((m) => m[1]);
+  assert.ok(ids.length >= 3);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.ok(!/\bverdict: "(true|false)"/.test(src), "only honest verdict labels");
+});
+
+test("home page uses the journey rail", async () => {
+  const fs = await import("node:fs");
+  const home = fs.readFileSync(new URL("../app/page.tsx", import.meta.url), "utf8");
+  assert.ok(home.includes("JourneyRail"));
+});

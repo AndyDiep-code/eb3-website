@@ -30,7 +30,7 @@ async function waitReady() {
   throw new Error("server not ready");
 }
 
-const PAGES = ["/", "/visa-bulletin", "/news", "/lo-trinh", "/lo-trinh/ds260", "/tracker", "/glossary", "/faq", "/guides", "/timeline-estimator"];
+const PAGES = ["/", "/visa-bulletin", "/news", "/lo-trinh", "/lo-trinh/ds260", "/tracker", "/glossary", "/faq", "/guides", "/timeline-estimator", "/fact-check"];
 
 try {
   await waitReady();
@@ -124,6 +124,16 @@ try {
     await page.locator('main input[type="checkbox"]').nth(0).check();
     await page.goto(BASE + "/lo-trinh", { waitUntil: "networkidle" });
     assert((await page.getByText("Đang ở đây").count()) > 0, "current stage not highlighted");
+    await page.close();
+  });
+
+  await check("home journey rail shows the next step after ticking tasks", async () => {
+    const page = await desktop.newPage();
+    await page.goto(BASE + "/lo-trinh/chon-agency", { waitUntil: "networkidle" });
+    await page.locator('main input[type="checkbox"]').nth(0).check();
+    await page.goto(BASE + "/", { waitUntil: "networkidle" });
+    const text = await page.getByTestId("journey-rail").innerText();
+    assert(/Việc tiếp theo/.test(text), "rail did not show next step: " + text.slice(0, 120));
     await page.close();
   });
 

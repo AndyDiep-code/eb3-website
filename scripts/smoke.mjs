@@ -18,6 +18,7 @@ const CHECKS = [
   ["/news", 200, []],
   ["/tracker", 200, []],
   ["/glossary", 200, ["203(g)"]],
+  ["/fact-check", 200, ["Tin đồn đã kiểm tra", "source-bar"]],
   ["/faq", 200, []],
   ["/guides", 200, []],
   ["/lo-trinh", 200, ["Lộ trình EB-3", "/lo-trinh/ds260"]],

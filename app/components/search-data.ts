@@ -43,6 +43,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   { href: "/school-enrollment-guide", title: "Trường Học", group: "Mới Đến Mỹ", description: "Đăng ký trường cho con: giấy tờ, tuổi & lớp, hỗ trợ ESL, hồ sơ từ VN" },
   { href: "/emergency-guide", title: "Khẩn Cấp", group: "Mới Đến Mỹ", description: "Gặp cảnh sát, vào bệnh viện, gọi 911, thẻ khẩn cấp tiếng Anh" },
   { href: "/scam-warning", title: "Cảnh Báo Lừa Đảo", group: "Mới Đến Mỹ", description: "Nhận biết và tránh các chiêu lừa đảo nhắm vào người Việt" },
+  { href: "/fact-check", title: "Tin Đồn Đã Kiểm Tra", group: "Theo Dõi & Tin Tức", description: "Kiểm chứng tin đồn EB-3 trên TikTok, Facebook với nguồn chính thức" },
 
   // Tài Chính
   { href: "/finance", title: "Tổng Quan Tài Chính", group: "Tài Chính", description: "Ngân hàng, xây credit, gửi tiền về VN, ngân sách, 401k tại Mỹ" },
